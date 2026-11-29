@@ -1,0 +1,128 @@
+{
+ "format": 6,
+ "videoId": "yyT3ttaBYVw",
+ "title": "'아틀란티스 소녀 (Atlantis Princess)' Cover by KiiiKiii JIYU",
+ "duration": 134,
+ "scannedAt": "2026-11-29T15:56:22+00:00",
+ "scannerVersion": "0.7.0",
+ "groups": [
+  {
+   "id": "kiiikiii",
+   "name": "KiiiKiii",
+   "faces": 273
+  }
+ ],
+ "skipMembers": [],
+ "skips": [],
+ "highlights": [],
+ "timeline": {
+  "fps": 3.0,
+  "frames": 400,
+  "members": [
+   {
+    "key": "kiiikiii:jiyu",
+    "member": "jiyu",
+    "name": "Jiyu",
+    "group": "KiiiKiii",
+    "profile": "kiiikiii",
+    "default": "normal"
+   },
+   {
+    "key": "kiiikiii:leesol",
+    "member": "leesol",
+    "name": "Leesol",
+    "group": "KiiiKiii",
+    "profile": "kiiikiii",
+    "default": "normal"
+   },
+   {
+    "key": "kiiikiii:sui",
+    "member": "sui",
+    "name": "Sui",
+    "group": "KiiiKiii",
+    "profile": "kiiikiii",
+    "default": "normal"
+   },
+   {
+    "key": "kiiikiii:haum",
+    "member": "haum",
+    "name": "Haum",
+    "group": "KiiiKiii",
+    "profile": "kiiikiii",
+    "default": "normal"
+   },
+   {
+    "key": "kiiikiii:kya",
+    "member": "kya",
+    "name": "Kya",
+    "group": "KiiiKiii",
+    "profile": "kiiikiii",
+    "default": "highlight"
+   }
+  ],
+  "rules": {
+   "fillGap": 3.0,
+   "median": 5,
+   "mergeGap": 1.0,
+   "minSkip": 2.0,
+   "edgeTrim": 0.5,
+   "minTrimmed": 1.5,
+   "hlMedian": 3,
+   "hlMergeGap": 2.0,
+   "hlMin": 1.0
+  },
+  "focusRule": {
+   "minRatio": 1.5,
+   "maxOffCenter": 0.3
+  },
+  "segments": [
+   {"start":0.0,"end":20.0,"members":["kiiikiii:jiyu"],"focus":"kiiikiii:jiyu"},
+   {"start":20.0,"end":23.67,"state":"unknown"},
+   {"start":23.67,"end":31.33,"members":["kiiikiii:jiyu"],"focus":"kiiikiii:jiyu"},
+   {"start":31.33,"end":32.67,"partial":["kiiikiii:jiyu"],"focus":"kiiikiii:jiyu"},
+   {"start":32.67,"end":33.33,"members":["kiiikiii:jiyu"],"focus":"kiiikiii:jiyu"},
+   {"start":33.33,"end":35.67,"partial":["kiiikiii:jiyu"],"focus":"kiiikiii:jiyu"},
+   {"start":35.67,"end":51.67,"members":["kiiikiii:jiyu"],"focus":"kiiikiii:jiyu"},
+   {"start":51.67,"end":52.33,"partial":["kiiikiii:jiyu"],"focus":"kiiikiii:jiyu"},
+   {"start":52.33,"end":60.67,"members":["kiiikiii:jiyu"],"focus":"kiiikiii:jiyu"},
+   {"start":60.67,"end":61.33,"partial":["kiiikiii:jiyu"],"focus":"kiiikiii:jiyu"},
+   {"start":61.33,"end":65.0,"members":["kiiikiii:jiyu"],"focus":"kiiikiii:jiyu"},
+   {"start":65.0,"end":65.67,"partial":["kiiikiii:jiyu"],"focus":"kiiikiii:jiyu"},
+   {"start":65.67,"end":68.67,"members":["kiiikiii:jiyu"],"focus":"kiiikiii:jiyu"},
+   {"start":68.67,"end":69.0,"partial":["kiiikiii:jiyu"],"focus":"kiiikiii:jiyu"},
+   {"start":69.0,"end":75.67,"members":["kiiikiii:jiyu"],"focus":"kiiikiii:jiyu"},
+   {"start":75.67,"end":76.67,"partial":["kiiikiii:jiyu"],"focus":"kiiikiii:jiyu"},
+   {"start":76.67,"end":93.33,"members":["kiiikiii:jiyu"],"focus":"kiiikiii:jiyu"},
+   {"start":93.33,"end":94.0,"partial":["kiiikiii:jiyu"],"focus":"kiiikiii:jiyu"},
+   {"start":94.0,"end":109.67,"members":["kiiikiii:jiyu"],"focus":"kiiikiii:jiyu"},
+   {"start":109.67,"end":111.33,"partial":["kiiikiii:jiyu"],"focus":"kiiikiii:jiyu"},
+   {"start":111.33,"end":121.67,"members":["kiiikiii:jiyu"],"focus":"kiiikiii:jiyu"},
+   {"start":121.67,"end":122.0,"partial":["kiiikiii:jiyu"],"focus":"kiiikiii:jiyu"},
+   {"start":122.0,"end":133.33,"members":["kiiikiii:jiyu"],"focus":"kiiikiii:jiyu"}
+  ],
+  "faces": {"fps":60,"hold":0.34,"cuts":[688,1206,1426,1717,2297,2490,2805,3018,3296,3554,3906,4082,4865,5405,5638,5938,6572,6702,6847,7125,7350],"tracks":{
+   "kiiikiii:jiyu": [
+    [0,"ArdKiHHSCIrYKJHOSiKrLLBHKSPKqiKlHOR1KqkKrG9RqKqKKuHaR0KqULOHHRZKp7KrHQSSKpWJcHbSeKouHzIDT9KoaICIJT4KnnINIeUaKoDJDIQUtKpAIIICUcKo1IbIRUIKo5IfH9UyKoiJ3IKUyKoIKGIhUOKn3KbIhUfKnxKeIsVdKn7KkIwVNKoMLJIuUxKn9K4I4VpKnxLYI3UqKn7LeIwUoKoDLWIwUpKoQMaImTaKoOLoIoUhKoNLQIcVFKndK0I6VDKngLAIsU3KnfLeI8UmKniL5I-UlKniMAI9UjKnZLpI1VaKnXKxIsVwKnWLAIoVXKnfLNIgVRKnwLJIgWFKoMK1IIU5Ko-MZIBTnKpKNHIRT_KpHNPIYTpKofLmI0UvKodLKIsUbKodLKIxT7KoGLJI8UCKnrKiJCUqKnZJoI1VYKnGJjI0VZKm8IFIoWTKm6IVIUWMKnEI1IIVzKnPKCIAU6KneKjH-U8KnHJfIRVgKm1KGITUjKmeJ4IaU4KnBJ7IHVkKngJ1IRVIKnVJ9IfU6KnRJdIVVrKmyJZIjVEKmTKSJDUaKmPJfJEVSKmFJnJFUsKl8JuJSU4KlyKIJOUeKlvKlIzUo"],
+    [688,"AhDIqHjReKgsJaHsRwKgWJRHzRbKggJPHsRWKgoJKHrR-KgxJRHuRrKhCJCHqRyKhYJiHiROKhtJZHhQ_Kh9IoHrR7KiAIAH2S5KiCHlH7SyKiVHnHrSSKiTHUHoR6KiZG6HbR_KiHGjHnRwKh7GaHqRkKh8GKHrSCKh_GVHrSAKiBGbHpR7Kh8GjHpRxKh3GpHhRxKhaGYHtSJKhDHLH2RWKgzHUIGSgKg2HhICSLKg6HvH8RmKhUHxHwRXKhqH2HnRiKh7H_HeRQKh6IMHjRTKh9IJHoRILh9H9HsRTKiDH0HwRvKiLH5HwRkKiUIKHvRjKiZJvH2QRKiaJyIEReKihKWIJRLKimKZIBRGKiaJzIISRKigJ7H7R1KiIJDH9RzKh-JUH3RaKhpJUHsR-KhEIpH8TTKhZIuHsSdKhsJjHiReKhvJkHyRLKhdI_H-RgKhqJuH1QqKiBK1H1Rt"],
+    [1429,"AbjOMKcYFKciPaKKXvKdhQbJ9X6KeIRGKBYMKd_SRKCYYKdaTiJwXcKbuSYJ2XzKZoSFJxYFKYRQuKCZOKWvRBJ0YdKVcPuKNZMKUxPWJ7X4KUGObJtYYKT_NiJvXHKUHNVJ9XwKUPMNKNYZKUrL3KYX9KWILPKTYSKXmLKKKZBKZPK5KPYuKa4KFKiYIKcaJiJ-YFKd-JhKNZIKfhKFKBYCKgmKmJdXcKhWJiJ2Y4KhzJxJpYPKhtKjJ8YVKhmLnJmX5"],
+    [1719,"AenGDUf1KKerEOUg0KKf7FLT8yOKiVDpTSxkKjQAXUGyIKlDBZTqyJKmQBJTRx8Kl-AQT3yFKmeAKTlxPKl1AATzwxKlhAKTTv8KkKAnTOuTKibAAT6u9KhtAAUHw1Kg6AATvvEKf9AATjvNKeVAATbtrKb-AAUBsvKabAATbshKXlAAUetbKVvAAUjtIKUPAAUQtfKSNAAVGtSKRwAAVYssKRyAAUesKKSMAAUqs9KSFAAUTs9KR4AAUEspKSDAATbspLRpAATcr2KQyAATXqDKQGAATuozKQSAATqnkKQyAATnm4KSAAATlnDKTbAATmmrKU9AAUVoOKX3AAT8mmKZsAAUjolKcgAAVLqbKeIAAUuriKfpAAUlqBKg4AAUOrDKiAAAUitaKimAAUrt0KirAEVLwLKjMDrViwVKinGdVmvtKhVIhWBxcKg1JzVxyUKfgK0VkxpKc_JoU_ywKbKIpUyyhKZnJMUwxUKYzKUTnuPKYnKwT9wxKYeHCSDzcKV4CbUZzD"],
+    [2300,"AhTOcPtmhKe8MhQPnCKdbKBQSoMKcqIQP4pGKcRHSPsoCKbqEkQAoHKbhEMQKoKKbkDOQ8o4KbxDAQwo8KbxB1RCo_KbUBkRApCKajAAQapWKZOAAP3oqKX3AAP-oGKXFAAPOnGKVfAAPknSKUBAAPKmSKSuAAPamQKSkAAPum4"],
+    [2490,"AZNN_DmIBKYqNiDlI0IYCNlDuI6KXSN6ECJDKXOOEECI1KXoOLDzIlKYMOoDpH0KYpOWDpIOKZBOcDpIGKZaOTDrIFKZxODDuIVKZ7N4DtIiKZ9NxDrIyKZ0NuDuIwKZhNyDuIdKZDOUDqIAKYqOJDqIQKYYOXDyIIKYiOaDwIEKYrOWD1IIKYuPLDpHtKY8O-DrINKZGOtDxIXKZcOiDvIZKZtOfDyIfKaIOWDuIyKagOTDvImKa6OMDvIlKbYOzDuIFKbvOfDzIQKbzOeDxIWKbfOPDrIe"],
+    [2808,"AZrIiKTZeKbvKGKIY1KdMKVKhY2KeYKqKZYdKfZKbKHZ2Kf9LRJ-ZUKgILkKTXvKgLLqJ0Y2KfsLFKBZOKeqLWKXZXKdqMVKHXxKcrMFKIYVKcdMNKCY1KcEMtKOaWKbaMnKPadKa6MRKJZ2KadMJKJZVKZvLtKHZNKYaK3KpY5KXZKvJ5YpKWRI-J9Y8"],
+    [3018,"AVJANTsyPKSeAeUu0kKR2AAU2xAKRsAAUmwHKR4AAUMvyKRoAAU6v1KSlAAU9vHKVdAAUxuJKZZAAUYrXKcBAAUjrJKeYAAUKrCKgIAAUBo6KhuAAUEp_KiMAAUXq4Kh-AAUwtMKhcAAVeseKiKAAU3uRKikAAU6wUKjCAcUlwMKh3CqUhxwKg8D2Utw9Kf2FBVTwBKftGqVUwIKgpGwUjvmKgTHTUmu9Kf5HMUyuwKfTGbVNvkKgXDUUuzZ"],
+    [3298,"AeeGWKFYbKfxHDKHXyKhjIjKPZFKjcK8KEZGKkXMsJ5ZbKjuOEKDZLKirO-J4ZdKhcOVKNZrKf1P3KjX9Kd6PWKZZiKchPbKNYiKbfOxKTZHKaoOmKNYoKZtMzKRYfKYYMPKaXSKXlJhKBX-KXfHsJ6YAKYVGcKKY4KZBF2KGX_KaGD-J-YvKceDYKBYlLdjC8J4XHKenCYKEY7KfJC4KKYeKgSEpKOZFKhVFcKSZw"],
+    [3559,"AQVKjOOiwKOwIKOEjfKN8GoNxhHKNGCsOwj-KM1CYPBiMKNpAAPDjwKPuAAOciLKSpAAObhQKWBAAObfPKZuAAObd_Kd1AAO6dhKhqAAOkdlKlXAAOid3KnrAAOgglKpsAYOag8KpoCvOogIKosDTOmhKKnFFHOeg0Kk0F3OPhLKh_GEOMiPKeXHbOGh6KaPHdOWixKWfH8OcjmKS3HOO3k4KQmHnPKi8KPeF2PSjXKQOIIO9iDKSqGLOuifKU0CNOqiPKWxBGOhhsKX_APOdgfKarAAOzfvKdvAAOkgyKfwAAOsgLKg_AAOsfj"],
+    [3909,"AVlAAQydUKYEAAQdjHKaHAAQejwKbeAAQml8KcpAARBojKdODJQeoeKdWE_Qop4KdSGgQioQKc9I8QdndKcxKEQYpfKcNMVQIpJKa8NiQJo2KZJNxQ1rBKYgOYQeoiKYXKCQup4KYwG-QDnwKZNFgQYovKZ5ENQzop"],
+    [4089,"AaTEzPkk_KbwBgPfk7KeFAAPTkTKetAAPxg8Kg1AAPRfEKhzAAPhhHKiKAAPpllKiVAiPqlHKh5BYQBkhKhxCTQPlXKiREMQUkwKjjFFQDj2KkZC4QEkDKk-AQQ5mFKmTAARWmHKnlAARelKKoUAARokBKl_BYR_k8Kj7EfRfkyKioIWSGkbKicIzR0krKiKJZRAj4KiIFmQwkpKipCiQtlMKj8CERJl5KlGDaRGlvKmJDJRcnKKnOEJQ7mEKnjE-RLlMKmpEuRhlIKmDCXR2k_KlECvRzjmKjwB_R3kSKiIDgRZlDKfjGiRYjkKfSJWQLhRKd8IuQHhhKbKHkROiaKYQG1RqjeKWZHDRfjCKUPGZRMjaKSUE8RZkELRvDLRPjTKRmCLRLj4KRPBtQ_kPKPaBLQ8kuKM5AARYgZKQMAAQuf_KSVAARTi8KUGAARRk2KVZAARYlxKWjAAQkmyKWqAAQ0pIKWtB0QioIKWaCxQlo0KWFDYQepRKVYEnQbpjKUpG-QVoGKTSHdQ7omKRgIvRJpZKQnJORBo4KOcKuQ7oWKNpM6QdmUKMNLlQinqKL4LcP-nbKLLJxQsnyKLvILQQoLKMeG1QqnLKNFE0QwoTKOIEMQ9o3KPWEFQlopKQEDRQxpZKQgCgRLptKRiDdQuoVKSAC7QWoSKSyDbQfo2KTLFQQZo3KTpGJQ-pL"],
+    [4870,"AjRNTFYMaKjbNwFWMkKisN3FRM5Kh2O8FPNBKhCQRFQMZKg1QnFQMKKg2QQFQMYKgjPDFXNSKf1OtFYNRKfWNzFPNvKeoNqFTM5KeSNfFTMPKeWMkFXMbKelLLFdNRIerKoFYNNKeEJUFlNzKdkJFFXNaKdgISFdN5Kd8IPFjNwKerIbFiNWKfhIsFfNIKgcIoFfNcKhaJBFeNHKijJuFaMjKiuKiFUNmKbaLnKDbBKbHM2J-ZVKasL2KPa_KbTLMKXaRKcxJ4KYapKeIIyKYaqKfiHmKiaYKhIGcKdaTKixE-KdaUKkUE4KPZ2KlhEsKcaeKm_F8KkZrKnQGiKEawKnIGaKEarKmRIKKcY9KlLJcKsakKj2KiK6Z_KikL5K_Y7KhLLHK9ZrKf9LTKcZtKfXKfKXaBKfXKTKaaoKfxKrKea-KgUKRKcbEKgmKcKjaYKg_KNKqa7KhTJkKrafKhPIyK3bQKhgI5K2ag"],
+    [5408,"AjrAAQ-oZKiJCrQLpQKfTGZQUoWKcrGhQ7pJKZtHNR6sDKYIM4P5nhKXwM3QJnoKXXL4Qio2KW_LbQpn4KWwK8QmmfKWcJrQpodKWMGqRtowKVwGJQaoHKUEEXQ1nlKSgErQtnZKRKCzQ1onKP7C9Q4oVKPqBfQuopKPUAARAocKOpAARBmVKPNAAQrkoKRAAAROj9KTNAARbjw"],
+    [5638,"AlMP2GCOlKlaQ_FaN9KlSQ0FjPBKlMR6FTNXKkkRWGMOAKk6QuGeOVKlTRGGiOgKlYQ0GnOPKlVQjGTODKlDQKGOOYKk4QPGAOeKkrQOF9OzKkdQRF9O5KkcQrFsOYKkpRLFhNmKk_Q6FgN7KlIRTFuOEKlSR7FyNlKlQSoGJNNKlOTFGPM1KlTSvGWNNKlfSrGgOSKmHT0F8NUKmCT3F7NcKmTTwF0NiKm2TqFpNcKm6TVF2NbKm2SsFzNmKmPS4GQOEKlLR4GWOZ"],
+    [5938,"AVPMLKHZVKTiJXKTaTKSRHnKhX9KRCHmKxYGKRJH2KoYjKSnHqKUYtKUVH9KdZELWEICKWZAKXzHaKNY1KZwIMKGYjKbwH1KCZXKeLH7KDZmKgQIXKQZiKiBJGKAZTKjqJdKQZdKlWKhKEZvKmnLUJ3Z-KnbNCJ1aBKnTO0J1Z0KmiP8J-ZWKkkRTJ3Y2KiARIKPY7KfGQtKLXHKbXO2KaYyKYYOmKjZmKXZOGKbYRKXdNzKWYAKXgLmKRYYKXYJgKLZBKXcIbJ-YzKYIHZKSYaKZaF4KCZhKZwE2KGY7KavEDKIZjKcNEkKEZUKdQEDKHZZKeUEiKKZAKefE7KKY0KeCGMKdXoKdqG8KVYLKdEJvKVWzKclKvJ6X5KdGNTKAYNKcsOLJvZHKbFOjKEY7KZcOfJxZKKYVOpJyZUKXWOtKDY-KWZNwJ2Z2KVZNXJ0Z4KUhOBKFZWKThNvJyZeKSMNPJ2ZtKQ6NZJ_Y0KPiLpJkZfKOELKJ6YkKMpICJvaBKLKHnJ6YWKKDFmKMYQKJvClJ3YnKJwAAKOY4KLkAAKPXlKO6AAKUZGKR1CrKVYw"],
+    [6579,"AiMAAUlqFKfcAAU1meKc3AAVcmEKctAAUHmZKb8AAUKmaKb3AAUvpRKbfAAU1qrKaXAAUTpvKYlAAU0n6KZBAAVArsKaaAAT5rtKa6AAURukKbZAAUEvY"],
+    [6709,"AiUOhIcVMKh3O1IkUlKhIPnIrUNKgfPzIvT6KgYQCIrUGKgAQAIjUFKfDP5IhT7Kd2P8IeUEKb-PqItUYKatPbIoUrKaKPAIyUHKZ2OUIpUeKZzNqIlUOKaDNJIhUV"],
+    [6849,"AjsQWFxPYKj6QXFkN5Kj5RpGDN6KkXSAGINfKkpQ5GKOoKkvQlGYOuKk3P0GdPXKlGPKGXPPKkwPpGrPUKk4PzGrPEKk5PeGnPbKk7PdGuPCKlJPmGlO_KlVO5GhPCKlTO0GePFKlLOfGdPSLlHOZGYPUKlJOpGJPmKlLOxF1PmKk-PZFtPCKkkPzFmO9Kj-PaFwPcKjyPpFgPIKjoPmFhO9KjvRMFaN-Kk1RuFJNOKk9P6FtOkKkxPWGTO0"],
+    [7130,"AfRIzOmm7KdkLJOGmBKcYLnOPnAKaWMbOGn0KZCMcOOo-KXzKhN9p3KW3PsOTl_KVtNjOqmbKUSLAOZnhKSyMKOplwKRZMsOSkvKQoJMOVloKP7DTPOoAKQNCTPIlJKRFAAPblfKTjAAPNkSKV3AAPOlmKXSAAPalgKX5AAP9l6KZTAAPylJKaXAAPanNKa5AAP2nz"],
+    [7350,"AaTOpIuVcKaWNeIpUyKamLwIwVpKbfLUIpVHKcmKPI1VGKd-JkIqUrKfnJfIjT8Kg-I6IkU3Kh_IZIjVMKiiJPIxUXKjGKbIrUQKjgK0IsUyKjpMRItVKKi_OLIzU7KiqO-IwVWKi3QBImUwIjBQIIxVDKi2QKI3U-KiUQ4IuUgKhdQbJAVIKgsQXItVBKf3PuJHVjKe8PYI0VNKS6AGQhpXKSKCcQko7KRXBsQzqoKQZBYQup9KPmBTQppGKO6BdQdosKOCBGQuo6KNgAARGpmKNBAxRIovKNJA7RIpBKNsArQ6pmKOxBiQnoqKPXBiQ2o2KQOCGQlozKQ1CIQ0pvKRxDhQqorKSlD7QvoLKTCEQQdnuKTBE2QYnVKSvFJQdnzKSpFVQUn5KSqE6QZotKSpFRQJolKSlFPQEnNKSNEXQRnnKRmDlQpoAKQzDbQcnkKQGDVQmnwKPqCtQvoLKPvC6QrnkKQSCEQknvKQ8A0Q6nxKRQAARCnpKRQAAQ1nKKQ2AAQ9nEKQjAAQ7oVKQrAAQRodKQwBHQUn4KQ1B6QEm_KQ_DDP2mHKQ3ExPgk3KQpErP4l0"]]
+  }}
+ }
+}
