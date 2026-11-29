@@ -1,0 +1,52 @@
+{
+ "format": 6,
+ "videoId": "e1IH2q8QNLM",
+ "title": "Pop Off Pop Off",
+ "duration": 141,
+ "scannedAt": "2026-11-29T19:52:12+00:00",
+ "scannerVersion": "0.7.0",
+ "groups": [],
+ "skipMembers": [],
+ "skips": [],
+ "highlights": [],
+ "timeline": {
+  "fps": 3.0,
+  "frames": 424,
+  "members": [],
+  "rules": {
+   "fillGap": 3.0,
+   "median": 5,
+   "mergeGap": 1.0,
+   "minSkip": 2.0,
+   "edgeTrim": 0.5,
+   "minTrimmed": 1.5,
+   "hlMedian": 3,
+   "hlMergeGap": 2.0,
+   "hlMin": 1.0
+  },
+  "focusRule": {
+   "minRatio": 1.5,
+   "maxOffCenter": 0.3
+  },
+  "segments": [
+   {"start":0.0,"end":2.0,"state":"none"},
+   {"start":2.0,"end":7.0,"state":"unknown"},
+   {"start":7.0,"end":14.0,"state":"none"},
+   {"start":14.0,"end":14.33,"state":"unknown"},
+   {"start":14.33,"end":21.0,"state":"none"},
+   {"start":21.0,"end":28.0,"state":"unknown"},
+   {"start":28.0,"end":84.0,"state":"none"},
+   {"start":84.0,"end":84.33,"state":"unknown"},
+   {"start":84.33,"end":87.67,"state":"none"},
+   {"start":87.67,"end":91.0,"state":"unknown"},
+   {"start":91.0,"end":112.0,"state":"none"},
+   {"start":112.0,"end":119.0,"state":"unknown"},
+   {"start":119.0,"end":133.0,"state":"none"},
+   {"start":133.0,"end":135.0,"state":"unknown"},
+   {"start":135.0,"end":141.33,"state":"none"}
+  ],
+  "faces": {"fps":60,"hold":0.34,"cuts":[],"tracks":{
+
+  }}
+ }
+}
