@@ -1,0 +1,49 @@
+{
+ "format": 6,
+ "videoId": "mMzpqqCBon0",
+ "title": "Blue Hour",
+ "duration": 130,
+ "scannedAt": "2026-11-29T19:45:19+00:00",
+ "scannerVersion": "0.7.0",
+ "groups": [],
+ "skipMembers": [],
+ "skips": [],
+ "highlights": [],
+ "timeline": {
+  "fps": 3.0,
+  "frames": 389,
+  "members": [],
+  "rules": {
+   "fillGap": 3.0,
+   "median": 5,
+   "mergeGap": 1.0,
+   "minSkip": 2.0,
+   "edgeTrim": 0.5,
+   "minTrimmed": 1.5,
+   "hlMedian": 3,
+   "hlMergeGap": 2.0,
+   "hlMin": 1.0
+  },
+  "focusRule": {
+   "minRatio": 1.5,
+   "maxOffCenter": 0.3
+  },
+  "segments": [
+   {"start":0.0,"end":21.0,"state":"none"},
+   {"start":21.0,"end":28.0,"state":"unknown"},
+   {"start":28.0,"end":42.0,"state":"none"},
+   {"start":42.0,"end":49.0,"state":"unknown"},
+   {"start":49.0,"end":77.0,"state":"none"},
+   {"start":77.0,"end":84.0,"state":"unknown"},
+   {"start":84.0,"end":91.0,"state":"none"},
+   {"start":91.0,"end":98.0,"state":"unknown"},
+   {"start":98.0,"end":105.0,"state":"none"},
+   {"start":105.0,"end":119.0,"state":"unknown"},
+   {"start":119.0,"end":126.0,"state":"none"},
+   {"start":126.0,"end":129.67,"state":"unknown"}
+  ],
+  "faces": {"fps":60,"hold":0.34,"cuts":[],"tracks":{
+
+  }}
+ }
+}
