@@ -1,0 +1,64 @@
+{
+ "format": 6,
+ "videoId": "hjcG58y_Fyc",
+ "title": "KiiiKiii 키키 'Pop Off Pop Off' Dance Practice",
+ "duration": 147,
+ "scannedAt": "2026-11-29T19:11:00+00:00",
+ "scannerVersion": "0.7.0",
+ "groups": [],
+ "skipMembers": [],
+ "skips": [],
+ "highlights": [],
+ "timeline": {
+  "fps": 3.0,
+  "frames": 440,
+  "members": [],
+  "rules": {
+   "fillGap": 3.0,
+   "median": 5,
+   "mergeGap": 1.0,
+   "minSkip": 2.0,
+   "edgeTrim": 0.5,
+   "minTrimmed": 1.5,
+   "hlMedian": 3,
+   "hlMergeGap": 2.0,
+   "hlMin": 1.0
+  },
+  "focusRule": {
+   "minRatio": 1.5,
+   "maxOffCenter": 0.3
+  },
+  "segments": [
+   {"start":0.0,"end":4.67,"state":"wide"},
+   {"start":4.67,"end":5.0,"state":"none"},
+   {"start":5.0,"end":10.0,"state":"wide"},
+   {"start":10.0,"end":10.33,"state":"none"},
+   {"start":10.33,"end":24.0,"state":"wide"},
+   {"start":24.0,"end":24.33,"state":"none"},
+   {"start":24.33,"end":26.33,"state":"wide"},
+   {"start":26.33,"end":27.0,"state":"none"},
+   {"start":27.0,"end":29.33,"state":"wide"},
+   {"start":29.33,"end":29.67,"state":"none"},
+   {"start":29.67,"end":33.67,"state":"wide"},
+   {"start":33.67,"end":34.0,"state":"none"},
+   {"start":34.0,"end":57.33,"state":"wide"},
+   {"start":57.33,"end":57.67,"state":"none"},
+   {"start":57.67,"end":82.67,"state":"wide"},
+   {"start":82.67,"end":83.0,"state":"none"},
+   {"start":83.0,"end":115.0,"state":"wide"},
+   {"start":115.0,"end":115.33,"state":"none"},
+   {"start":115.33,"end":127.0,"state":"wide"},
+   {"start":127.0,"end":127.33,"state":"unknown"},
+   {"start":127.33,"end":127.67,"state":"none"},
+   {"start":127.67,"end":139.0,"state":"wide"},
+   {"start":139.0,"end":139.33,"state":"unknown"},
+   {"start":139.33,"end":140.33,"state":"wide"},
+   {"start":140.33,"end":141.67,"state":"none"},
+   {"start":141.67,"end":142.0,"state":"wide"},
+   {"start":142.0,"end":146.67,"state":"none"}
+  ],
+  "faces": {"fps":60,"hold":0.34,"cuts":[8526],"tracks":{
+
+  }}
+ }
+}
