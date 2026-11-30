@@ -1,0 +1,175 @@
+{
+ "format": 6,
+ "videoId": "R5KZon9z5_c",
+ "title": "RUKA’s solo dance practice🩶",
+ "duration": 47,
+ "scannedAt": "2026-11-30T12:31:25+00:00",
+ "scannerVersion": "0.7.0",
+ "groups": [
+  {
+   "id": "babymonster",
+   "name": "BABYMONSTER",
+   "faces": 7
+  }
+ ],
+ "skipMembers": [
+  {
+   "member": "pharita",
+   "name": "Pharita",
+   "group": "BABYMONSTER",
+   "profile": "babymonster"
+  }
+ ],
+ "skips": [],
+ "highlights": [],
+ "timeline": {
+  "fps": 3.0,
+  "frames": 142,
+  "members": [
+   {
+    "key": "babymonster:ruka",
+    "member": "ruka",
+    "name": "Ruka",
+    "group": "BABYMONSTER",
+    "profile": "babymonster",
+    "default": "normal"
+   },
+   {
+    "key": "babymonster:pharita",
+    "member": "pharita",
+    "name": "Pharita",
+    "group": "BABYMONSTER",
+    "profile": "babymonster",
+    "default": "skip"
+   },
+   {
+    "key": "babymonster:asa",
+    "member": "asa",
+    "name": "Asa",
+    "group": "BABYMONSTER",
+    "profile": "babymonster",
+    "default": "normal"
+   },
+   {
+    "key": "babymonster:ahyeon",
+    "member": "ahyeon",
+    "name": "Ahyeon",
+    "group": "BABYMONSTER",
+    "profile": "babymonster",
+    "default": "normal"
+   },
+   {
+    "key": "babymonster:rami",
+    "member": "rami",
+    "name": "Rami",
+    "group": "BABYMONSTER",
+    "profile": "babymonster",
+    "default": "normal"
+   },
+   {
+    "key": "babymonster:rora",
+    "member": "rora",
+    "name": "Rora",
+    "group": "BABYMONSTER",
+    "profile": "babymonster",
+    "default": "normal"
+   },
+   {
+    "key": "babymonster:chiquita",
+    "member": "chiquita",
+    "name": "Chiquita",
+    "group": "BABYMONSTER",
+    "profile": "babymonster",
+    "default": "highlight"
+   }
+  ],
+  "rules": {
+   "fillGap": 3.0,
+   "median": 5,
+   "mergeGap": 1.0,
+   "minSkip": 2.0,
+   "edgeTrim": 0.5,
+   "minTrimmed": 1.5,
+   "hlMedian": 3,
+   "hlMergeGap": 2.0,
+   "hlMin": 1.0
+  },
+  "focusRule": {
+   "minRatio": 1.5,
+   "maxOffCenter": 0.3
+  },
+  "segments": [
+   {"start":0.0,"end":0.67,"state":"none"},
+   {"start":0.67,"end":4.67,"members":["babymonster:ruka"],"focus":"babymonster:ruka"},
+   {"start":4.67,"end":6.33,"state":"unknown"},
+   {"start":6.33,"end":8.0,"state":"wide"},
+   {"start":8.0,"end":9.0,"state":"unknown"},
+   {"start":9.0,"end":9.33,"state":"wide"},
+   {"start":9.33,"end":10.0,"state":"unknown"},
+   {"start":10.0,"end":11.0,"state":"wide"},
+   {"start":11.0,"end":11.33,"state":"none"},
+   {"start":11.33,"end":11.67,"state":"wide"},
+   {"start":11.67,"end":12.0,"state":"unknown"},
+   {"start":12.0,"end":14.67,"state":"wide"},
+   {"start":14.67,"end":15.33,"state":"none"},
+   {"start":15.33,"end":16.0,"state":"unknown"},
+   {"start":16.0,"end":16.33,"state":"wide"},
+   {"start":16.33,"end":16.67,"state":"unknown"},
+   {"start":16.67,"end":17.0,"state":"none"},
+   {"start":17.0,"end":17.33,"state":"wide"},
+   {"start":17.33,"end":18.33,"state":"unknown"},
+   {"start":18.33,"end":21.0,"state":"wide"},
+   {"start":21.0,"end":21.33,"state":"unknown"},
+   {"start":21.33,"end":22.0,"state":"wide"},
+   {"start":22.0,"end":22.33,"state":"unknown"},
+   {"start":22.33,"end":22.67,"state":"none"},
+   {"start":22.67,"end":23.0,"state":"wide"},
+   {"start":23.0,"end":24.0,"state":"unknown"},
+   {"start":24.0,"end":24.33,"members":["babymonster:ruka"]},
+   {"start":24.33,"end":24.67,"members":["babymonster:ruka"],"focus":"babymonster:ruka"},
+   {"start":24.67,"end":25.0,"state":"unknown"},
+   {"start":25.0,"end":26.33,"members":["babymonster:ruka"]},
+   {"start":26.33,"end":26.67,"state":"wide"},
+   {"start":26.67,"end":27.0,"state":"unknown"},
+   {"start":27.0,"end":27.67,"state":"none"},
+   {"start":27.67,"end":28.0,"state":"unknown"},
+   {"start":28.0,"end":28.67,"state":"none"},
+   {"start":28.67,"end":29.0,"state":"unknown"},
+   {"start":29.0,"end":29.33,"state":"wide"},
+   {"start":29.33,"end":30.0,"state":"none"},
+   {"start":30.0,"end":31.33,"state":"unknown"},
+   {"start":31.33,"end":31.67,"members":["babymonster:ruka"],"focus":"babymonster:ruka"},
+   {"start":31.67,"end":33.0,"state":"unknown"},
+   {"start":33.0,"end":33.67,"state":"none"},
+   {"start":33.67,"end":34.33,"state":"unknown"},
+   {"start":34.33,"end":34.67,"state":"none"},
+   {"start":34.67,"end":35.0,"state":"unknown"},
+   {"start":35.0,"end":36.0,"state":"none"},
+   {"start":36.0,"end":36.67,"state":"unknown"},
+   {"start":36.67,"end":37.33,"state":"none"},
+   {"start":37.33,"end":38.0,"state":"unknown"},
+   {"start":38.0,"end":38.33,"state":"none"},
+   {"start":38.33,"end":40.33,"state":"unknown"},
+   {"start":40.33,"end":41.0,"state":"none"},
+   {"start":41.0,"end":41.33,"members":["babymonster:ruka"],"focus":"babymonster:ruka"},
+   {"start":41.33,"end":41.67,"state":"wide"},
+   {"start":41.67,"end":42.33,"members":["babymonster:ruka"],"focus":"babymonster:ruka"},
+   {"start":42.33,"end":42.67,"state":"unknown"},
+   {"start":42.67,"end":43.33,"members":["babymonster:ruka"],"focus":"babymonster:ruka"},
+   {"start":43.33,"end":44.33,"state":"unknown"},
+   {"start":44.33,"end":45.0,"state":"none"},
+   {"start":45.0,"end":45.67,"state":"unknown"},
+   {"start":45.67,"end":47.33,"state":"none"}
+  ],
+  "faces": {"fps":60,"hold":0.34,"cuts":[333,1482,2675],"tracks":{
+   "babymonster:ruka": [
+    [38,"AbxWtFhLfKcXXKFCLsKc6YpFELyKdbYME7LuKeEYnEpLDKevYOEkKpKfPWEEmL3KfwXDEkLAKgsWrFKNuKhfVUFeNDKh9TPFMMoKiZPKFPM_Ki0QhFRM7KjRQ1FBMeKjxORFJMYKjnK-FXMjKjsNpFeM-KjdN1FJNbKi9MwFaMrKisKyFCLVKicPbE2JuKiGO-FAJCKiMNQExJUKhrNlFPJ8"],
+    [1408,"AcKLbCzF3KbpNADCGjKb2NlC3GcKb-NjDsHLKcZOEELHvKcFNsEUIVKbMMjEqJUKa0LTEmJ1"],
+    [1498,"Ac6OzDWGzKdKQfDHGWKdvRhCpGJKeARoCgGjKeSReCeGBKefRACjGAKfGQlCbFvKfxRXCTF5"],
+    [1878,"AeIP9C8GgKdBQQCxGXKd3QaCoGV"],
+    [1918,"AihPLCjGK"],
+    [2468,"AfkPLCCEFKf7O_B7EXKfeNgB4D5KfKMTB7ENKehNECBEbKd-NCCIFBKeJMuCAFXKeLMrCgGOKfLNECvGdKgZP5C3GiKg4OiDJG7Kg9PVDOGYKgoO0DJGe"],
+    [2638,"AdyUyDMGmKd5XtDLGc"]]
+  }}
+ }
+}
