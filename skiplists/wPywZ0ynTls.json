@@ -1,0 +1,263 @@
+{
+ "format": 6,
+ "videoId": "wPywZ0ynTls",
+ "title": "[키키팡팡] 📢 얘들아 우리 자컨 데뷔했어🎉 | Teaser",
+ "duration": 104,
+ "scannedAt": "2026-11-30T09:26:05+00:00",
+ "scannerVersion": "0.7.0",
+ "groups": [
+  {
+   "id": "kiiikiii",
+   "name": "KiiiKiii",
+   "faces": 231
+  }
+ ],
+ "skipMembers": [],
+ "skips": [],
+ "highlights": [
+  {
+   "member": "kya",
+   "name": "Kya",
+   "group": "KiiiKiii",
+   "profile": "kiiikiii",
+   "ranges": [
+    {
+     "start": 0.0,
+     "end": 3.33
+    },
+    {
+     "start": 8.0,
+     "end": 10.67
+    },
+    {
+     "start": 13.67,
+     "end": 19.0
+    },
+    {
+     "start": 25.67,
+     "end": 29.0
+    },
+    {
+     "start": 35.33,
+     "end": 36.33
+    },
+    {
+     "start": 38.33,
+     "end": 41.33
+    },
+    {
+     "start": 44.0,
+     "end": 45.67
+    },
+    {
+     "start": 92.0,
+     "end": 97.0
+    }
+   ]
+  }
+ ],
+ "timeline": {
+  "fps": 3.0,
+  "frames": 312,
+  "members": [
+   {
+    "key": "kiiikiii:jiyu",
+    "member": "jiyu",
+    "name": "Jiyu",
+    "group": "KiiiKiii",
+    "profile": "kiiikiii",
+    "default": "normal"
+   },
+   {
+    "key": "kiiikiii:leesol",
+    "member": "leesol",
+    "name": "Leesol",
+    "group": "KiiiKiii",
+    "profile": "kiiikiii",
+    "default": "normal"
+   },
+   {
+    "key": "kiiikiii:sui",
+    "member": "sui",
+    "name": "Sui",
+    "group": "KiiiKiii",
+    "profile": "kiiikiii",
+    "default": "normal"
+   },
+   {
+    "key": "kiiikiii:haum",
+    "member": "haum",
+    "name": "Haum",
+    "group": "KiiiKiii",
+    "profile": "kiiikiii",
+    "default": "normal"
+   },
+   {
+    "key": "kiiikiii:kya",
+    "member": "kya",
+    "name": "Kya",
+    "group": "KiiiKiii",
+    "profile": "kiiikiii",
+    "default": "highlight"
+   }
+  ],
+  "rules": {
+   "fillGap": 3.0,
+   "median": 5,
+   "mergeGap": 1.0,
+   "minSkip": 2.0,
+   "edgeTrim": 0.5,
+   "minTrimmed": 1.5,
+   "hlMedian": 3,
+   "hlMergeGap": 2.0,
+   "hlMin": 1.0
+  },
+  "focusRule": {
+   "minRatio": 1.5,
+   "maxOffCenter": 0.3
+  },
+  "segments": [
+   {"start":0.0,"end":2.67,"members":["kiiikiii:haum","kiiikiii:jiyu","kiiikiii:kya","kiiikiii:leesol"]},
+   {"start":2.67,"end":3.33,"members":["kiiikiii:haum","kiiikiii:jiyu","kiiikiii:kya","kiiikiii:leesol","kiiikiii:sui"]},
+   {"start":3.33,"end":3.67,"members":["kiiikiii:haum","kiiikiii:jiyu","kiiikiii:leesol","kiiikiii:sui"]},
+   {"start":3.67,"end":4.0,"members":["kiiikiii:haum","kiiikiii:sui"]},
+   {"start":4.0,"end":4.67,"state":"none"},
+   {"start":4.67,"end":7.67,"members":["kiiikiii:sui"],"focus":"kiiikiii:sui"},
+   {"start":7.67,"end":8.0,"members":["kiiikiii:haum","kiiikiii:jiyu","kiiikiii:sui"]},
+   {"start":8.0,"end":10.67,"members":["kiiikiii:haum","kiiikiii:jiyu","kiiikiii:kya"]},
+   {"start":10.67,"end":11.0,"members":["kiiikiii:jiyu"],"focus":"kiiikiii:jiyu"},
+   {"start":11.0,"end":12.0,"state":"unknown"},
+   {"start":12.0,"end":12.67,"state":"none"},
+   {"start":12.67,"end":13.33,"members":["kiiikiii:sui"]},
+   {"start":13.33,"end":13.67,"members":["kiiikiii:haum","kiiikiii:sui"]},
+   {"start":13.67,"end":16.0,"members":["kiiikiii:kya","kiiikiii:sui"]},
+   {"start":16.0,"end":16.33,"state":"unknown"},
+   {"start":16.33,"end":17.33,"members":["kiiikiii:leesol"],"focus":"kiiikiii:leesol"},
+   {"start":17.33,"end":19.0,"members":["kiiikiii:kya"],"focus":"kiiikiii:kya"},
+   {"start":19.0,"end":19.67,"members":["kiiikiii:sui"],"focus":"kiiikiii:sui"},
+   {"start":19.67,"end":20.67,"state":"none"},
+   {"start":20.67,"end":22.0,"state":"wide"},
+   {"start":22.0,"end":23.0,"members":["kiiikiii:jiyu"],"focus":"kiiikiii:jiyu"},
+   {"start":23.0,"end":24.0,"state":"unknown"},
+   {"start":24.0,"end":25.0,"members":["kiiikiii:leesol"],"focus":"kiiikiii:leesol"},
+   {"start":25.0,"end":25.67,"members":["kiiikiii:haum"],"focus":"kiiikiii:haum"},
+   {"start":25.67,"end":26.33,"members":["kiiikiii:kya"],"focus":"kiiikiii:kya"},
+   {"start":26.33,"end":27.0,"members":["kiiikiii:leesol"],"focus":"kiiikiii:leesol"},
+   {"start":27.0,"end":27.67,"members":["kiiikiii:jiyu"],"focus":"kiiikiii:jiyu"},
+   {"start":27.67,"end":29.0,"members":["kiiikiii:haum","kiiikiii:jiyu","kiiikiii:kya","kiiikiii:leesol","kiiikiii:sui"]},
+   {"start":29.0,"end":31.33,"state":"unknown"},
+   {"start":31.33,"end":31.67,"state":"none"},
+   {"start":31.67,"end":32.67,"state":"unknown"},
+   {"start":32.67,"end":33.33,"members":["kiiikiii:sui"],"focus":"kiiikiii:sui"},
+   {"start":33.33,"end":33.67,"state":"unknown"},
+   {"start":33.67,"end":34.0,"state":"none"},
+   {"start":34.0,"end":34.33,"state":"wide"},
+   {"start":34.33,"end":35.33,"state":"unknown"},
+   {"start":35.33,"end":36.0,"members":["kiiikiii:kya"],"focus":"kiiikiii:kya"},
+   {"start":36.0,"end":36.33,"members":["kiiikiii:haum","kiiikiii:kya"]},
+   {"start":36.33,"end":38.33,"members":["kiiikiii:jiyu"],"focus":"kiiikiii:jiyu"},
+   {"start":38.33,"end":39.33,"members":["kiiikiii:haum","kiiikiii:kya"]},
+   {"start":39.33,"end":40.33,"state":"wide"},
+   {"start":40.33,"end":41.33,"members":["kiiikiii:haum","kiiikiii:kya"]},
+   {"start":41.33,"end":42.0,"state":"none"},
+   {"start":42.0,"end":44.0,"state":"unknown"},
+   {"start":44.0,"end":45.0,"members":["kiiikiii:kya"],"focus":"kiiikiii:kya"},
+   {"start":45.0,"end":45.67,"members":["kiiikiii:kya"],"partial":["kiiikiii:haum"]},
+   {"start":45.67,"end":47.33,"members":["kiiikiii:jiyu","kiiikiii:sui"]},
+   {"start":47.33,"end":51.67,"members":["kiiikiii:leesol"],"focus":"kiiikiii:leesol"},
+   {"start":51.67,"end":54.33,"state":"unknown"},
+   {"start":54.33,"end":55.33,"members":["kiiikiii:jiyu"]},
+   {"start":55.33,"end":55.67,"state":"unknown"},
+   {"start":55.67,"end":58.0,"members":["kiiikiii:jiyu","kiiikiii:sui"]},
+   {"start":58.0,"end":59.0,"members":["kiiikiii:jiyu"]},
+   {"start":59.0,"end":62.0,"state":"unknown"},
+   {"start":62.0,"end":62.67,"members":["kiiikiii:jiyu"]},
+   {"start":62.67,"end":65.0,"state":"unknown"},
+   {"start":65.0,"end":66.0,"state":"wide"},
+   {"start":66.0,"end":67.0,"state":"none"},
+   {"start":67.0,"end":67.67,"members":["kiiikiii:haum"],"focus":"kiiikiii:haum"},
+   {"start":67.67,"end":68.67,"members":["kiiikiii:haum"]},
+   {"start":68.67,"end":70.67,"state":"unknown"},
+   {"start":70.67,"end":71.33,"members":["kiiikiii:leesol"]},
+   {"start":71.33,"end":75.67,"state":"unknown"},
+   {"start":75.67,"end":76.0,"state":"none"},
+   {"start":76.0,"end":79.33,"state":"unknown"},
+   {"start":79.33,"end":80.67,"state":"wide"},
+   {"start":80.67,"end":83.67,"state":"unknown"},
+   {"start":83.67,"end":85.33,"members":["kiiikiii:haum"]},
+   {"start":85.33,"end":87.67,"state":"unknown"},
+   {"start":87.67,"end":88.0,"state":"wide"},
+   {"start":88.0,"end":89.67,"state":"unknown"},
+   {"start":89.67,"end":90.0,"members":["kiiikiii:leesol"],"focus":"kiiikiii:leesol"},
+   {"start":90.0,"end":90.67,"members":["kiiikiii:leesol"]},
+   {"start":90.67,"end":92.0,"state":"unknown"},
+   {"start":92.0,"end":97.0,"members":["kiiikiii:haum","kiiikiii:jiyu","kiiikiii:kya","kiiikiii:leesol","kiiikiii:sui"]},
+   {"start":97.0,"end":99.0,"members":["kiiikiii:haum","kiiikiii:jiyu","kiiikiii:leesol"]},
+   {"start":99.0,"end":104.0,"state":"none"}
+  ],
+  "faces": {"fps":60,"hold":0.34,"cuts":[233,450,646,716,768,826,1031,1144,1236,1311,1384,1439,1662,1739,1779,1804,1852,1892,1949,1995,2027,2172,2292,2357,2415,2485,2568,2643,2738,2838,3098,3909,4017,4119,4199,4272,4314,4367,4387,4414,4832,5135,5198,5480,5936],"tracks":{
+   "kiiikiii:haum": [
+    [0,"ArrimC1HEIrtidC3HBKruiOC6G9KrxiFC4G6Kr0h1C9HCKr4hzDDHIKsCh1DAHBKsJhyDCHYKsPhzC_HRKsWh0DCHEKsUhqC9HPKsUhqC8HcKsTh8C7HKKsNiUC5HNKsJilCqHCKr4i9CeG8KrkjMChGwKrgi-CZG1KroiqCWHEKruitCYG-Kr1i9CnG8Krri3ChGpKrgjDCOGEKrljPCMGc"],
+    [458,"At1kECOGZKuWjhCaG6KuujGC0HcKuxi-C_HqKuzjFDAHiKutjCDBHiKuoi5DFHfKuljADCHOKugirC7HeKuiifC2HfKuhizC2HbKuciUCzHBKuSiSC4HQKuAieC-HIKtxipDGGyKtkiWDIG1KtqiRDKG5KtpivDNG5KtdjDDMGy"],
+    [798,"ATIX-FCNvKUqXsFuOEKXnWLGCN-"],
+    [1499,"AclNEGVO0Kc6MqGMPAKdNMoGNPEKdGMkGLO5"],
+    [1669,"ArZPlCeF7KrYQCCfFqKrLQOCgFlKrBQaClFZKq9QaCnFYKq2QeCoFUKq0QeCmFV"],
+    [2150,"ALGSHBzFaKLeSfCcF9KLnRiClGW"],
+    [2300,"AHiNmHDUdKHrNVHNUeKH1M3HTUuKGwLYHgWCKFLJDH2Y1KFYJJH7Ye"],
+    [2420,"AcdU9HqRbKdOS8HqSZKeFQ_HpS4KerPTHiS8KenOxHfS-Kc7OdHcS0KaFPEHERe"],
+    [2708,"AAAHSEPSTKAAGXEjSwKAAFTE0TY"],
+    [4019,"AOGO-GCOrKQNOjGTOuKRfPFGGO2KSeQiF7PTKS5UkF6OpKS1WdGCOdKTVWQF2OSKTaVoF1OMKTgUKGAOTKTUTZF-OU"],
+    [5018,"AYqLAITSCKZlNiIFQ6KaoKwIRRRKbmLeIORbKbOINIdR8KaqLvIKSkKbhJZIDSVKc2LSH3S4KeMMfH_SuKcgKcIZSF"],
+    [5528,"AnyQJDoHDKniQWDpHJKnSQfDuHQKm8Q1D2HTKmqRID0HbKmtQ8D4HuKm1Q-D4H0Km_Q-D5H8KnTRGD0HvKnfRRD4HjKnvRXDwHWKn1RODyHgKoARgDzHUKoAReDzHVKn8RVD0HbKn7RYDxHXKn6RQDxHkKoCP1DrIDKoNOLDtH2KoNOfDtH4KoPO7DtHwKoJRSDsHTKn-RkDpHTKoEQ7DrHpKoIPVDhHyKoDN_DjHMKoEOyDmHnKoHQLDtHiKoGQKDuHpKoGPgDtH1KoKOyDtHiKokOqDuHmKpGQBDwHZKpqQrD1HdKqFPpD4HqKqSPTD3HzKqDOeDtH0KpuOGDlH1KpeOrDoHpKpLPTDmHmKpIPlDcHi"]],
+   "kiiikiii:jiyu": [
+    [0,"AM9hZDEHRIM0g6DLHgKNGgqDOHRKNRgpDLHRKNOgdDMHeKNJgaDMHeKNFgcDOHeKNFgdDQHkKM_geDSHpKM4gbDTHlKMygcDPHmKMvgeDNHuKMxgjDOHrKMzgkDNHoKMzgTDQHlKMzf5DSHlKMvgDDVHXKMygJDQHQKM4gSDTHJKNFgZDUHQKNXgwDQHKKNqgzDMHfKOQg2C_Hd"],
+    [458,"AO6jQCMGqKPBjJCMGyKPAjACPG6KOUicCrHdKNFiUDTH7KNTiWDFIJKNbi9DJH2KNijpDIHoKODi7DRIOKOJi4DRIWKOHi2DSIWKOOi2DPIUKOQi5DPICKOTi-DRILKOdjADRIIKOpjODUIFKOvjgDNIBKOBjwDTHuKOjj9DJHL"],
+    [648,"AbVMEGFPcKdFMXGaPgKgJLWGbQc"],
+    [1319,"AcnMVJuXYKcnMgJjXMKcdMHJYXQKbcL5HxWwKavL1GvWaKadL7GmWUKaVL7GdWO"],
+    [1629,"AcfMrHRQaKcfM_HQQTKciM9HQQUKcoMtHMQP"],
+    [1669,"AFtP2CoF3KF0PvClGLKF1P9CnF2KF6QKCkFmKF7QKCkFmKF6QKCkFlKF4QHClFn"],
+    [2180,"AaQJWIpUtKaMJKIwVOKaOJDIpU3KaKJJImUqKaMJTISUkKZbG2JKXFKZAGMJxX9KZBGiJoX8KZAG0JmXVKY_GyJhXwKZAGfJlYZKZAGbJqYh"],
+    [2738,"ABOTCI0UeKBGSkI3UhKBISJI3VOKBJSGI0VIKBWSRI7VKKBKSKI4VCKBFRzI4VHKBFR5I3VJKBAR8I0VMKA4SJI2VA"],
+    [3248,"AgHPvDVISKg7PeDcIlKhZPXDyIuUh2PRDvI1KhRPBDxI5KgXOxD1JNeebN3DrJYKeYNxDkJcKeQN2DxJmKeVODD8J6Ke4OcD9KDKfYOGEDKHKfwOPD9KGKfqOiD8J7KfaORD8KGKesOxEEJ4UeeNOERLPKeTN4ESKwKePN5EHKvUd-N1EHLDKd4N0EGLALd4OUD9KkKdmOPEGK1KdWOTEHKtKcvOkEQKV"],
+    [3729,"AU2VoGAPXKSCUiF_PuKP3SLGRQL"],
+    [5488,"Af3R4CfFVKfmSqCgFKKe7TOCtFiKd_S2DAGJKc7RZDlH1KcWSQDuHYKcCSvDsHbKbuTKDzHfKbqTrD2HSKbvTuD1HbKb5TtDzHnKcHTvDxHsKcXTvD2HlKciToD2HdKcuTqDzHdKc2TrDvHcKc-TvDqHPKdATjDvHTKdATcDwHXKdBTUDvHXKdCTGDtHbKc9RyDwH8KdDRtDxH3KdDSLDyHeKc8S8D1HhKc4TUD0HiKc1TDDyHvKcvSvD5H5KckSbD6HoKcbSND3HlKcXSoD9HZKccSyD9HmKcfS3D5HkKccSfD8IIKckRvD1IOKcvR2DsHtKdJSfDoHsKc1TZDsHfKckTdDzHZKc7SfDvH7Kc1SJDzH0KcsSRDxH4KcuSXDxHvKcrSvD2H5KcMTeD8Hg"]],
+   "kiiikiii:kya": [
+    [0,"AhKg9DMHmIhCgyDLHtKg5g4DLHpKhJgnDKHoKh3gRDMHkKingIDWHmKjTgBDIHsKjqgADIHtKj3gDDCHtKj7gHDCHtKj_gMDBHuKj_gPDAHrKjsgIDKHtKjVfwDIHtKi8gPDAHcKi0gEC-HdKimgYC7HgKikgsDAHbKifgqDDHKKiRgfDMHOKhwgICzHaKhhgMCaHOKhwgTCZG7KiHgsCSGo"],
+    [458,"AkZhuB-GwKj7hQCNHdKjqhjCiHgKjqhoCsHbKjYhjCxHqKjVhnCzHoKjdhvCzHrKjVhnC1HxKjOhvC5HwKjGhbDDICKjXhQDTHkKjchbDGHwKjWhWDLHsKjahtDQHjKjMhiDTHrKjLhkDOHOKjgiNDOG3KjmiWDMHLKjvhqDFHY"],
+    [828,"AVMPYFHM8KVYO3FJMcKVxMxE6M5KWHMIFQMbKWrMoFPNkKWxMRFOM6KW-LvFFM6KXKJrFMMXKXRKeFfMbKYFJBE8MuKX8IsE9NBKX6JDE9MwKX0ICFDNA"],
+    [1039,"AbLMeH_UjKbtMTHtUTKbbMIH4USKbJLjIBUKKa6K_IHUXKaWKQIkUqKaCJxIeUuKZvJAIlVTKZ3I0InVgKaUIwIoVcKa5JFIaVW"],
+    [1539,"AdTNiF4O3Kc_NqF9OrKcgNUGEO0KbfMdGEO3KbdNSGAOY"],
+    [1669,"A4cPuCPFiK4pP-CMFsK40QVCIFbK4vQfCJFJK4wQnCGFHK4zQnCGFLK43QmCLFK"],
+    [2130,"AdqUsCnGDKegUSCsGtKfGSeCwG0KgPSpC4G1KilSkC_HI"],
+    [2300,"AcBJTJRVlKcuI9JGWoKdMJyIhWxKddIdInXTKddGLJXaWKdiGMJaaH"],
+    [2420,"A0NQdIHTcK0ePlIIUAK01OaIFULK09NnIJUSK00MuIHUnKy2MTIQUvKvFNQH8R3"],
+    [2648,"AcoNcI_T_KcMOZJMUgKcCO-JZT_KcCPeJZT-Kb-PrI7UAKblP6IwT5KbcQHI1T1KbOQBI2T4KbPPYI6UB"],
+    [5528,"AM0OQDXHoKMIOeDdH5KMBPIDbHsKL8PZDgHsKMAQLDyHWKMSQoDzHJKMuQ5D9G_KM0Q2D_HFKNAQvD2HIKNAQeD3HXKNHQtDxHGKNHQtDzHIKNRQkD5HXKNmQ_D0HAKNtQyD-HVKN2QzD1HDKN4Q5D1G_KN5RBDyGzKN3Q2D2HTKN3P4D2HyKNhPzEAH4KNLP6EJHuKMrQlEDHYKMLRoD-HOKL8QDEEHmKMlOpEPHZKNCO5EKHWKMtPvEQHhKMZSCEWHMKMWREEVHs"]],
+   "kiiikiii:leesol": [
+    [0,"AYRfPC_IBIYIfmC5HqKYAfrC2H4KYDfhC4H6KYEfSC7H_KYVfLC8H8KY4fBC4H4KZVfHCqHnKZZfTCoHhKZdfVCoHmKZffVCoHqKZffQCpHtKZffRCmHkKZafSCqHfKZHfLC2HsKYkepDGICKYcenDAIKKYLesDEICKX7eqDDICKX1egDFIBKX6elDEH0KYFevDCHzKYjfBC8IIKYvfzC5Hp"],
+    [988,"AXoTGIeXYKaKX1IMXPLZZVQIJWsKZEUIH8WrKYpSMIFWC"],
+    [1439,"Ae3PPIHR5KeFQNIFRzKdYRYH9RMKcxRgH9RbKcaQ4H3RHKcGQjHsRK"],
+    [1589,"AcVMlGdQLKcRMLGeQCKcUMNGhQFKcbMDGhQD"],
+    [1669,"ASKOTCZGKKSJOhCcGGKSHOpCbFyKSIOyCbFzKSKO0CbFxKSKO2CdFtKSKOzCdFs"],
+    [2838,"AW1NqHYSTKWsNaHfSoKWmNDHjS8KWkMtHoTOKWoMhHnTXKWlMSHqTXKWiLzHpTvKWWLdH2T5KVoKiH4UlKUzJNH4U0KT_IvIJTKKT0I2IFTJKTzIxIHTPKTsIqIQTZKTrIjIUTqKTlIhIcT4KTfIiImUMKTbIhIqUeKTYH6IqVVKTMHsIzVyKSyHfJMWSKScG_JfXJKSmGxJTXrKSVGjJfYHKSRGhJjYfKSFGPJyZU"],
+    [4249,"AWgOWFpRjKW1MTF7S7KYgMSGATN"],
+    [4640,"AodRpBuD6KoQR8BqEGKn1RVBsEqKnYQ-BxEDKnKRhB4DaKnYR3B0DiKn6SKBwDnKolSWBwD6Ko-R-BsEDKpIR4BoEK"],
+    [5378,"AU0OqILVeKUAOCIsVfKRdKFIkWdKO6JaIcU-KM3JXIKUEKOQHYIJUVKR1IaIJVSKVJKkIOUBKYYFwIHP7KbGGIIAPeKbtGVITQS"],
+    [5528,"AVSMNDvIBKUqMUDvIqKUJNJDpIeKTxNtDmIcKTkOPDbIYKTeOPDeIiKTiONDgIlKTnOODgIgKTzOBDjIpKT3N-DjIkKT_ODDfIdKUAN9DjIcKUFNyDiIkKUKNyDjIhKUONzDlIZKUQNwDkIXKURNxDjIUKUTNrDjIaKUSM5DgIxKUCL8DpInKToL1DtIZKTLL7D0IuKSyMbD8I4KSkM4EDIpKSkNOEAIkKSzMgDsIvKTIMeDqIZKTcNEDrIoKToOFD1IgKTiM4DoIvKToLfDrI7KTwLZDsIjKTXMED3IfKS2NOEPIjKTSNtD5IUKUJNbDoImKUnMIDoItKUmMBDwIXKUoMZDqImKUeNdDlIlKUSNcDoIn"]],
+   "kiiikiii:sui": [
+    [158,"AWJHzCeGVKV7JkCsGbKV8LGCuGXKWGMYCtGVKWRNCCvGYKWUNdCwGfKWbN7CxGfKWgONCuF-"],
+    [288,"AcjOaGcRsKbBSjGuSTKZ7XXG5RnKZPZwHJRWKYqa2HbRTKYja7HOSQKYKa9HGSTKYHaWHERGKYEZfHERoKYdZ0G7R2KYYaDG_RhKYsZ9HARnKYgaCHFRnKY9ZjG_RsKY-ZkHASNKZAZiHASOKYgZrHGSL"],
+    [458,"AXNPyCpGZKXKPgCpGKKXHN5CjF0KWWM9C4F9KWgL6C1GrKW2MmC2GFKXDMlCxGBKXMMyCwF7KXoLfCtGz"],
+    [768,"AfsH_EcNDKecG_FCPaKeuIxFUO4Ke3K0FVNqKfHNGFiNoKfWO-FfNM"],
+    [828,"AgLNGFTMsKgfNNFMMhKhAKTFSNeKhgMnFXMGKhZMXFaMIKheK6FSMfKhQH3FFM1KguH5EyL9KgzLUEpLoKhAKFEkLmKg7JRErMWKg4HSE2NLKg8E7FDNJ"],
+    [1149,"AoXMZDaKiKoFMyDPKdKoAM2DQKcKoFM2DUKb"],
+    [1669,"AfYOlCZF8KffPFCUGIKfmPECbGFKfnPMCaGBKfjPYCWF0KfiPMCWF1KfhPOCVF0"],
+    [1959,"AllG1Kcc8KnQJIJRcGKnxJtJvaHKpEMbKDZX"],
+    [2738,"AcXLvIoU2KcHLzIpVCKb_L3IkUuKb5MAIgVOKb1MGIdVIKb0MKIYVGKb0MAIZVKKb3L5IZVLKb4L8IVVCKb2MFIWVH"],
+    [3338,"AmwNTDvJAKmjN6DyI-KmlOHDxJJKmdOzECJCKmcPyEAI1KmVPpEDIvKmVPXDyIpKl1PZDzIgKluPSD0ItKliPsEGIrUm6OaENIzUo8PqEQJ-"],
+    [3679,"AjvQaFwNnKiSQlFyN9"],
+    [5528,"Az_OIDoHxK0AOoDqIBKznPADrIEKzXPDDtIQKzTPMDrIRKzZPCDuIgKzlPRDtIXKzrPGDvIkKz5PIDxIXK0BPGDtIOK0HO5DrILK0IOkDvIbK0KOiDvITK0POMDxIPK0yNhDvIPK1GMcDuIbK1QLWDmI3K1LLJDuI7K0vLiD2ITKz4MLDzIaKzQPjDuH9KyyQEDvH0KycP1DuH2KyWM7DrIrKyiK_DrIGKyxLcDxI1KzVN6DzIxKzsRSD9HvKzzR0D6HlK0DPQD2IvK0KK5D0I9K0KK6D1IzKz_LwDxI2Kz7QZDvIOK0CTCD2HYK0VSiD7H1"],
+    [5898,"A05LFD5IrK0rLeD6JE"]]
+  }}
+ }
+}
