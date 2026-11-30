@@ -1,0 +1,172 @@
+{
+ "format": 6,
+ "videoId": "GbaRPSFuLsA",
+ "title": "티키타카 명상세션 | 머리가 맑아지는 1분 휴식법 (no music)",
+ "duration": 98,
+ "scannedAt": "2026-11-30T07:12:35+00:00",
+ "scannerVersion": "0.7.0",
+ "groups": [
+  {
+   "id": "kiiikiii",
+   "name": "KiiiKiii",
+   "faces": 75
+  }
+ ],
+ "skipMembers": [],
+ "skips": [],
+ "highlights": [
+  {
+   "member": "kya",
+   "name": "Kya",
+   "group": "KiiiKiii",
+   "profile": "kiiikiii",
+   "ranges": [
+    {
+     "start": 28.67,
+     "end": 32.33
+    },
+    {
+     "start": 49.33,
+     "end": 51.33
+    },
+    {
+     "start": 76.0,
+     "end": 78.33
+    }
+   ]
+  }
+ ],
+ "timeline": {
+  "fps": 3.0,
+  "frames": 293,
+  "members": [
+   {
+    "key": "kiiikiii:jiyu",
+    "member": "jiyu",
+    "name": "Jiyu",
+    "group": "KiiiKiii",
+    "profile": "kiiikiii",
+    "default": "normal"
+   },
+   {
+    "key": "kiiikiii:leesol",
+    "member": "leesol",
+    "name": "Leesol",
+    "group": "KiiiKiii",
+    "profile": "kiiikiii",
+    "default": "normal"
+   },
+   {
+    "key": "kiiikiii:sui",
+    "member": "sui",
+    "name": "Sui",
+    "group": "KiiiKiii",
+    "profile": "kiiikiii",
+    "default": "normal"
+   },
+   {
+    "key": "kiiikiii:haum",
+    "member": "haum",
+    "name": "Haum",
+    "group": "KiiiKiii",
+    "profile": "kiiikiii",
+    "default": "normal"
+   },
+   {
+    "key": "kiiikiii:kya",
+    "member": "kya",
+    "name": "Kya",
+    "group": "KiiiKiii",
+    "profile": "kiiikiii",
+    "default": "highlight"
+   }
+  ],
+  "rules": {
+   "fillGap": 3.0,
+   "median": 5,
+   "mergeGap": 1.0,
+   "minSkip": 2.0,
+   "edgeTrim": 0.5,
+   "minTrimmed": 1.5,
+   "hlMedian": 3,
+   "hlMergeGap": 2.0,
+   "hlMin": 1.0
+  },
+  "focusRule": {
+   "minRatio": 1.5,
+   "maxOffCenter": 0.3
+  },
+  "segments": [
+   {"start":0.0,"end":16.33,"state":"none"},
+   {"start":16.33,"end":20.0,"members":["kiiikiii:sui"],"focus":"kiiikiii:sui"},
+   {"start":20.0,"end":23.33,"state":"unknown"},
+   {"start":23.33,"end":28.67,"members":["kiiikiii:jiyu"],"focus":"kiiikiii:jiyu"},
+   {"start":28.67,"end":32.33,"members":["kiiikiii:kya"],"focus":"kiiikiii:kya"},
+   {"start":32.33,"end":34.33,"state":"unknown"},
+   {"start":34.33,"end":37.67,"members":["kiiikiii:haum"],"focus":"kiiikiii:haum"},
+   {"start":37.67,"end":42.0,"state":"none"},
+   {"start":42.0,"end":46.0,"members":["kiiikiii:haum"],"focus":"kiiikiii:haum"},
+   {"start":46.0,"end":49.33,"state":"unknown"},
+   {"start":49.33,"end":51.33,"members":["kiiikiii:kya"],"focus":"kiiikiii:kya"},
+   {"start":51.33,"end":52.0,"state":"unknown"},
+   {"start":52.0,"end":52.33,"state":"none"},
+   {"start":52.33,"end":53.67,"partial":["kiiikiii:haum"],"focus":"kiiikiii:haum"},
+   {"start":53.67,"end":54.0,"members":["kiiikiii:haum"],"focus":"kiiikiii:haum"},
+   {"start":54.0,"end":55.0,"state":"unknown"},
+   {"start":55.0,"end":55.67,"state":"none"},
+   {"start":55.67,"end":56.0,"state":"unknown"},
+   {"start":56.0,"end":56.67,"state":"none"},
+   {"start":56.67,"end":61.33,"state":"unknown"},
+   {"start":61.33,"end":61.67,"state":"wide"},
+   {"start":61.67,"end":62.67,"state":"unknown"},
+   {"start":62.67,"end":63.33,"members":["kiiikiii:jiyu"],"focus":"kiiikiii:jiyu"},
+   {"start":63.33,"end":63.67,"members":["kiiikiii:jiyu"]},
+   {"start":63.67,"end":64.33,"state":"none"},
+   {"start":64.33,"end":64.67,"members":["kiiikiii:haum"]},
+   {"start":64.67,"end":65.33,"members":["kiiikiii:haum"],"focus":"kiiikiii:haum"},
+   {"start":65.33,"end":66.0,"state":"unknown"},
+   {"start":66.0,"end":66.33,"members":["kiiikiii:haum"],"focus":"kiiikiii:haum"},
+   {"start":66.33,"end":67.33,"state":"none"},
+   {"start":67.33,"end":71.0,"members":["kiiikiii:sui"],"focus":"kiiikiii:sui"},
+   {"start":71.0,"end":71.33,"partial":["kiiikiii:sui"],"focus":"kiiikiii:sui"},
+   {"start":71.33,"end":72.67,"state":"none"},
+   {"start":72.67,"end":76.0,"members":["kiiikiii:jiyu"],"focus":"kiiikiii:jiyu"},
+   {"start":76.0,"end":78.33,"partial":["kiiikiii:kya"],"focus":"kiiikiii:kya"},
+   {"start":78.33,"end":81.0,"state":"unknown"},
+   {"start":81.0,"end":82.0,"members":["kiiikiii:haum"]},
+   {"start":82.0,"end":82.33,"members":["kiiikiii:haum"],"focus":"kiiikiii:haum"},
+   {"start":82.33,"end":82.67,"state":"none"},
+   {"start":82.67,"end":83.0,"state":"unknown"},
+   {"start":83.0,"end":84.33,"members":["kiiikiii:jiyu"],"focus":"kiiikiii:jiyu"},
+   {"start":84.33,"end":85.0,"members":["kiiikiii:leesol"],"focus":"kiiikiii:leesol"},
+   {"start":85.0,"end":89.0,"state":"unknown"},
+   {"start":89.0,"end":97.67,"state":"none"}
+  ],
+  "faces": {"fps":60,"hold":0.34,"cuts":[1204,1394,1719,1944,2518,2758,2963,3076,3258,3411,3689,3829,3926,3984,3986,4039,4249,4362,4555,4697,4865,4972,5050,5103,5228,5338,5696,5856],"tracks":{
+   "kiiikiii:haum": [
+    [1949,"Ab0P0K2YUKb0PyLAY-KbvPVLKacKa1TvLGYwKZWVbLIZMKXqW4LWZ_LWqXgLYZ4KXCUoLVauKXlSELnagKaTR7KoYsKeBRjKGX-KhDTWKNU1KjUOvJsXyKkeOjJ-XyKkjOdJ1YVKkIP3JvXjKkIP8JsYHKkdQrJiYQKkdRNJqXsKj6QyJkYUKiVRbJOYAKgLQqJOXtKfQREJgXnKd_RGJnW3KcTPRKZZTKarPrK3aNKZPRjLdaKKYJRGMibaKXvSxMxakKXMQ0MjbwKXJS9L-aEKWyQGMacz"],
+    [2518,"AXWNhJhUdKYMMiJuVGKZhNDJST_KZ4OJJ7U_KbBP3JNS7KaXOJJ4UuKaUOnJ_VGKaeOcJ4VXKajOIJ9V4KanOyJ7VJKauOxJ_VIKalOrJ6VGKafPXJ3UjKacOhJ7VrKaYPBJ9VIKaVPGJzU_KaWPGJnU7KaUO5JkU3KaTOMJiVpKaePEJuUrKauOiJfUyKa-OWJTU8KbGN-JJVjKbLN2JQVt"],
+    [3078,"AjVINEVJKKi7FUE5K6KjRAAGCJPKiYAAGpHNKfsAAG4IwUbcAAH7JcKXWAAJTNzKUeAAKHRRKTXAAK2UMKUEAAMSUoKT7AANdWYKVDAAOeW_KWjAAPJZrKXmAAP3cjKWsAAQeiLKSjDPSRnX"],
+    [3859,"AAAV-GgUHKEoWnISRzKLXW8HmRBKRkWEHTQtKWXVoHWQuKaLR0HjRUKcIMqHMRL"],
+    [3949,"ATZKoFSNnKUNOaFRMeKU4SBFGLkKQiT_FFL2"],
+    [4870,"ADdVcLtecKEkT0KoeaKFvS3LRfXKGOU6KSemKGpVLJ9efKGzTBJ7fSKICSsKddGKIzRTKSec"]],
+   "kiiikiii:jiyu": [
+    [1399,"AY1LFKqYEKYvK2KtYVKYtK-K0YPKYuK8K4YYKY4KxK1YkKY-K6K7YjKZBLYLFYhKZELaLOYtKZBLULWZAKY7LSLMZKKYpLMLTZbKYbK2LcZ1KYWKsLfaDKYbKmLhaRKYXKiLnacKYZKPLqauKYXKGLwa1KYUKTL2bCKYOKIL8bkKYNKFMLbmKYDKDMGbyKXxKJMHbxKXvKEMKb3KXxJ6MUcAKXxJ3MZcPKXwJ6MhcUKXtJ2MnceKXtJmMtcnKXvJTM0c3KX4JWMwcyKYDJYMwczKYTJsMtcq"],
+    [3769,"AKTWnMhaJKMoRBM-a1KWjN0MGckKeUMlMXbZKi3KqMBa3Ki6KALuYv"],
+    [4369,"AaAUkJBTHKaAUyJDS_KZ7U4JCS9KZ4U2I-TKKZ2U3I-TEKZ2U9I7S5KZ3U6I5S2KZ5U7I5SyKZ6U1I4SxKZ9UmI2S8KaMUfI1StKadUNIxTFKamUZIvS9KasUbIuS4LanUXIvTBKaiUmI0TDKagUXIxS_KarUZIqS4Ka1T3IlTN"],
+    [4980,"Aa4TtIeTHKbKTRIdTFKb_RjIJTPIcZRFIHTLKcfQwIFTQKchQlH_TBKc3QbH9TCKdFQkHxS4"]],
+   "kiiikiii:kya": [
+    [1719,"AWMK9T2q5KWfLiTppjKVwH6T3pMKVKEXT1qtKUeFbTfnzKTZDkTootKTlD5TAmnKUDEkSAlRKUdEtRTkOKVLEpQSjmKWfGfOtgqKXAHTN5fXKXaINNWdwKX6JbM2cAKYVJ0MjbRKYqKNMXabKY3KqMDZ-KYoKbMJaEKY5KpMJZ9KZQKpL6Z8KZLKKL6a2KZMLBL4avKZMLsL8aw"],
+    [2968,"AXMTJKxZ7KU-RpMle1KS9R7OQjEKUHVIORmVKTabrQZkUKUGdHQbi4KU8ZcQEhqKW1W-PjhwKY3W2PPf5KaxXxPehCKd2arPDh9"],
+    [3799,"AAAASOmj8KD1ADQ_icKGVAAPjgu"],
+    [4560,"AdRAAhI3AKbnAAhx5MKbAAAfI43KayAAft7tKbDAAgs7MKbQAAgE7jKbLAAeh8lKanAAe_8qKarAAeo-FKbVAAe2_RKbKAAgP_CKcKAAg_-iKciAAgy-jKcLAAgs-C"]],
+   "kiiikiii:leesol": [
+    [5058,"AbSHPJnVpKbcHMJlVfKbgHIJkVwKbkHZJhVjKbkGtJcVk"]],
+   "kiiikiii:sui": [
+    [988,"AXpOYLMVuKXhNVLgW8LXmMOLtYjKXiL7MBZLKXwL4L7ZpKX0MEMJZzKX2MLMSZ7KX6MLMTaKKX0MPMgaXKXyMVMqajKXoLyM1bVKXpL7M4bmKXmL9M7b5KXoMNNFb-KXsMINNcWKXnL5NOcwKXoMJNPcnKXmMANTc6KXlL7NddPKXiL-NmdXKXYL2NudoKXbM3NvdG"],
+    [3258,"ATTTIGhPNKTCQvGpQ0KTrMuHQRsKQDPnH1RB"],
+    [4039,"AblAALic5KaABjLTd9KZKBmLed2KYgC6L9exKZtCnL9fUKbEFkL6erKd9EfMCeaKhOBBMPfsKkBBBMWfkKm6A0MSfiKobCmMleaKoKBRMme1Km6ACMNeJKlYAbMAdjKi3CoLWc3KgLD8K3b_KerEjKnbAKeVEqKeaMKeuEcKpbTKfXECK5auKf6ChLCb0"],
+    [4249,"Aa9AAKuaFKZ4AAKlZDKZFAAKjYt"]]
+  }}
+ }
+}
