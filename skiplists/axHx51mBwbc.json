@@ -1,0 +1,125 @@
+{
+ "format": 6,
+ "videoId": "axHx51mBwbc",
+ "title": "BABYMONSTER - ‘SHEESH’ TEASER | RAMI",
+ "duration": 17,
+ "scannedAt": "2026-11-30T23:33:32+00:00",
+ "scannerVersion": "0.7.0",
+ "groups": [
+  {
+   "id": "babymonster",
+   "name": "BABYMONSTER",
+   "faces": 23
+  }
+ ],
+ "skipMembers": [
+  {
+   "member": "pharita",
+   "name": "Pharita",
+   "group": "BABYMONSTER",
+   "profile": "babymonster"
+  }
+ ],
+ "skips": [],
+ "highlights": [],
+ "timeline": {
+  "fps": 3.0,
+  "frames": 50,
+  "members": [
+   {
+    "key": "babymonster:ruka",
+    "member": "ruka",
+    "name": "Ruka",
+    "group": "BABYMONSTER",
+    "profile": "babymonster",
+    "default": "normal"
+   },
+   {
+    "key": "babymonster:pharita",
+    "member": "pharita",
+    "name": "Pharita",
+    "group": "BABYMONSTER",
+    "profile": "babymonster",
+    "default": "skip"
+   },
+   {
+    "key": "babymonster:asa",
+    "member": "asa",
+    "name": "Asa",
+    "group": "BABYMONSTER",
+    "profile": "babymonster",
+    "default": "normal"
+   },
+   {
+    "key": "babymonster:ahyeon",
+    "member": "ahyeon",
+    "name": "Ahyeon",
+    "group": "BABYMONSTER",
+    "profile": "babymonster",
+    "default": "normal"
+   },
+   {
+    "key": "babymonster:rami",
+    "member": "rami",
+    "name": "Rami",
+    "group": "BABYMONSTER",
+    "profile": "babymonster",
+    "default": "normal"
+   },
+   {
+    "key": "babymonster:rora",
+    "member": "rora",
+    "name": "Rora",
+    "group": "BABYMONSTER",
+    "profile": "babymonster",
+    "default": "normal"
+   },
+   {
+    "key": "babymonster:chiquita",
+    "member": "chiquita",
+    "name": "Chiquita",
+    "group": "BABYMONSTER",
+    "profile": "babymonster",
+    "default": "highlight"
+   }
+  ],
+  "rules": {
+   "fillGap": 3.0,
+   "median": 5,
+   "mergeGap": 1.0,
+   "minSkip": 2.0,
+   "edgeTrim": 0.5,
+   "minTrimmed": 1.5,
+   "hlMedian": 3,
+   "hlMergeGap": 2.0,
+   "hlMin": 1.0
+  },
+  "focusRule": {
+   "minRatio": 1.5,
+   "maxOffCenter": 0.3
+  },
+  "segments": [
+   {"start":0.0,"end":0.67,"state":"none"},
+   {"start":0.67,"end":2.33,"members":["babymonster:rami"],"focus":"babymonster:rami"},
+   {"start":2.33,"end":2.67,"state":"unknown"},
+   {"start":2.67,"end":5.33,"members":["babymonster:rami"],"focus":"babymonster:rami"},
+   {"start":5.33,"end":5.67,"partial":["babymonster:rami"],"focus":"babymonster:rami"},
+   {"start":5.67,"end":7.0,"members":["babymonster:rami"],"focus":"babymonster:rami"},
+   {"start":7.0,"end":9.0,"partial":["babymonster:rami"],"focus":"babymonster:rami"},
+   {"start":9.0,"end":9.33,"members":["babymonster:rami"],"focus":"babymonster:rami"},
+   {"start":9.33,"end":16.67,"state":"none"}
+  ],
+  "faces": {"fps":60,"hold":0.34,"cuts":[142,150,155,220,315,348,402,468,507,565],"tracks":{
+   "babymonster:rami": [
+    [48,"ASmBdT6xQKSaCUVm1UKSCDXXy6BKSVEqZB7LKSCGGZm55KRoECal79KRpCybG9NKQ-AAcZ__KQ6AAcl__KQ_AAco_7"],
+    [148,"AQGF0QPnc"],
+    [158,"AV8FbP8rIKYXDSPsmmKYeApPSkfKXHAAOGiGKWCAANKhlKVSCIMkhIKVAFwMafj"],
+    [228,"AZPAAaI5AKd3AAcm0vKY5AAfN7KKN4AAgc_6KQSCMOllkKYFFSO2oNKeTDrQEqhKgRAARxsOKfrAATlv2"],
+    [318,"ANfAAYm5mKLQAAXUzJKQ0AAXtrU"],
+    [348,"AYGAdQ-qBKfxD0RQpEKajIsR3tGKRUJIRYr4KLsHEQyqdKKxDjQPq3"],
+    [408,"ANCAAYL6IKOmAAYJz1KRuAAZ9n-KTPAAZ7s5KXYAAWfwRKYPAAWUzg"],
+    [468,"AHsAAbExqKHiAAbe1_KGKAAbw0bJEoAAcOy1"],
+    [508,"AUnAAUna2KSyAATHjCKRaAASgozKQqAASxsBKRLAASytTKRzAAT7wS"]]
+  }}
+ }
+}
