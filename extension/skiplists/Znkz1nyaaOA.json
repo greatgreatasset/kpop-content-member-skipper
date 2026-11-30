@@ -1,0 +1,188 @@
+{
+ "format": 6,
+ "videoId": "Znkz1nyaaOA",
+ "title": "CHIQUITA’s 5Bite Buldak Challenge 🔥",
+ "duration": 187,
+ "scannedAt": "2026-11-30T12:14:38+00:00",
+ "scannerVersion": "0.7.0",
+ "groups": [
+  {
+   "id": "babymonster",
+   "name": "BABYMONSTER",
+   "faces": 404
+  }
+ ],
+ "skipMembers": [
+  {
+   "member": "pharita",
+   "name": "Pharita",
+   "group": "BABYMONSTER",
+   "profile": "babymonster"
+  }
+ ],
+ "skips": [],
+ "highlights": [
+  {
+   "member": "chiquita",
+   "name": "Chiquita",
+   "group": "BABYMONSTER",
+   "profile": "babymonster",
+   "ranges": [
+    {
+     "start": 0.0,
+     "end": 36.67
+    },
+    {
+     "start": 44.67,
+     "end": 46.0
+    },
+    {
+     "start": 56.0,
+     "end": 60.0
+    },
+    {
+     "start": 68.33,
+     "end": 75.33
+    },
+    {
+     "start": 85.0,
+     "end": 186.67
+    }
+   ]
+  }
+ ],
+ "timeline": {
+  "fps": 3.0,
+  "frames": 562,
+  "members": [
+   {
+    "key": "babymonster:ruka",
+    "member": "ruka",
+    "name": "Ruka",
+    "group": "BABYMONSTER",
+    "profile": "babymonster",
+    "default": "normal"
+   },
+   {
+    "key": "babymonster:pharita",
+    "member": "pharita",
+    "name": "Pharita",
+    "group": "BABYMONSTER",
+    "profile": "babymonster",
+    "default": "skip"
+   },
+   {
+    "key": "babymonster:asa",
+    "member": "asa",
+    "name": "Asa",
+    "group": "BABYMONSTER",
+    "profile": "babymonster",
+    "default": "normal"
+   },
+   {
+    "key": "babymonster:ahyeon",
+    "member": "ahyeon",
+    "name": "Ahyeon",
+    "group": "BABYMONSTER",
+    "profile": "babymonster",
+    "default": "normal"
+   },
+   {
+    "key": "babymonster:rami",
+    "member": "rami",
+    "name": "Rami",
+    "group": "BABYMONSTER",
+    "profile": "babymonster",
+    "default": "normal"
+   },
+   {
+    "key": "babymonster:rora",
+    "member": "rora",
+    "name": "Rora",
+    "group": "BABYMONSTER",
+    "profile": "babymonster",
+    "default": "normal"
+   },
+   {
+    "key": "babymonster:chiquita",
+    "member": "chiquita",
+    "name": "Chiquita",
+    "group": "BABYMONSTER",
+    "profile": "babymonster",
+    "default": "highlight"
+   }
+  ],
+  "rules": {
+   "fillGap": 3.0,
+   "median": 5,
+   "mergeGap": 1.0,
+   "minSkip": 2.0,
+   "edgeTrim": 0.5,
+   "minTrimmed": 1.5,
+   "hlMedian": 3,
+   "hlMergeGap": 2.0,
+   "hlMin": 1.0
+  },
+  "focusRule": {
+   "minRatio": 1.5,
+   "maxOffCenter": 0.3
+  },
+  "segments": [
+   {"start":0.0,"end":9.67,"members":["babymonster:chiquita"],"focus":"babymonster:chiquita"},
+   {"start":9.67,"end":10.0,"partial":["babymonster:chiquita"],"focus":"babymonster:chiquita"},
+   {"start":10.0,"end":21.67,"members":["babymonster:chiquita"],"focus":"babymonster:chiquita"},
+   {"start":21.67,"end":23.33,"state":"none"},
+   {"start":23.33,"end":33.0,"members":["babymonster:chiquita"],"focus":"babymonster:chiquita"},
+   {"start":33.0,"end":33.33,"partial":["babymonster:chiquita"],"focus":"babymonster:chiquita"},
+   {"start":33.33,"end":36.67,"members":["babymonster:chiquita"],"focus":"babymonster:chiquita"},
+   {"start":36.67,"end":44.67,"state":"none"},
+   {"start":44.67,"end":46.0,"members":["babymonster:chiquita"],"focus":"babymonster:chiquita"},
+   {"start":46.0,"end":55.67,"state":"none"},
+   {"start":55.67,"end":56.0,"state":"unknown"},
+   {"start":56.0,"end":56.67,"members":["babymonster:chiquita"],"focus":"babymonster:chiquita"},
+   {"start":56.67,"end":57.0,"state":"unknown"},
+   {"start":57.0,"end":60.0,"members":["babymonster:chiquita"],"focus":"babymonster:chiquita"},
+   {"start":60.0,"end":68.33,"state":"none"},
+   {"start":68.33,"end":75.33,"members":["babymonster:chiquita"],"focus":"babymonster:chiquita"},
+   {"start":75.33,"end":85.0,"state":"none"},
+   {"start":85.0,"end":85.33,"members":["babymonster:chiquita"],"focus":"babymonster:chiquita"},
+   {"start":85.33,"end":88.33,"partial":["babymonster:chiquita"],"focus":"babymonster:chiquita"},
+   {"start":88.33,"end":91.67,"members":["babymonster:chiquita"],"focus":"babymonster:chiquita"},
+   {"start":91.67,"end":94.0,"partial":["babymonster:chiquita"],"focus":"babymonster:chiquita"},
+   {"start":94.0,"end":94.33,"members":["babymonster:chiquita"],"focus":"babymonster:chiquita"},
+   {"start":94.33,"end":97.0,"partial":["babymonster:chiquita"],"focus":"babymonster:chiquita"},
+   {"start":97.0,"end":98.33,"members":["babymonster:chiquita"],"focus":"babymonster:chiquita"},
+   {"start":98.33,"end":103.0,"partial":["babymonster:chiquita"],"focus":"babymonster:chiquita"},
+   {"start":103.0,"end":130.67,"members":["babymonster:chiquita"],"focus":"babymonster:chiquita"},
+   {"start":130.67,"end":131.67,"partial":["babymonster:chiquita"],"focus":"babymonster:chiquita"},
+   {"start":131.67,"end":146.67,"members":["babymonster:chiquita"],"focus":"babymonster:chiquita"},
+   {"start":146.67,"end":147.0,"partial":["babymonster:chiquita"],"focus":"babymonster:chiquita"},
+   {"start":147.0,"end":155.33,"members":["babymonster:chiquita"],"focus":"babymonster:chiquita"},
+   {"start":155.33,"end":156.67,"partial":["babymonster:chiquita"],"focus":"babymonster:chiquita"},
+   {"start":156.67,"end":161.0,"members":["babymonster:chiquita"],"focus":"babymonster:chiquita"},
+   {"start":161.0,"end":161.33,"partial":["babymonster:chiquita"],"focus":"babymonster:chiquita"},
+   {"start":161.33,"end":174.0,"members":["babymonster:chiquita"],"focus":"babymonster:chiquita"},
+   {"start":174.0,"end":174.33,"partial":["babymonster:chiquita"],"focus":"babymonster:chiquita"},
+   {"start":174.33,"end":186.67,"members":["babymonster:chiquita"],"focus":"babymonster:chiquita"},
+   {"start":186.67,"end":187.33,"state":"none"}
+  ],
+  "faces": {"fps":60,"hold":0.34,"cuts":[380,578,1046,1134,1304,1390,2084,2190,2242,2456,2534,3226,3324,3594,3824,3866,3916,3960,4104,4522,4712,5090,5368,5492,10650],"tracks":{
+   "babymonster:chiquita": [
+    [0,"AZxGDKOZYIacIQJrXtKa7KKJRWiKa7KaJOWBKbHKTI_V9Kb5KYI0VhKcGKNIzVkKbuJ5JCVyKbyJxI8V9KbdJfI_WLKbIIdJMWoKbUHsJHWJKb4HpI6VeKX5AAKeXUKXLAALTX9KW6AALwZiKWzAAL6asKXRAALiayUX5BYK3a6KX4BCLJbEKZSPbItUFKZhP8IoTsKZCPkItUNKZaQIIuTvKZyRsIrTTKZpTAIpSfKZXRrIuTQKZIQuIsTrKZkQPImT8KZ4PSIhUZKZ-PTIjUXKbLHzIYVXKa_GzIcVjKbNGjIeVoKbOGnIoV3KbTF5I4WLKb2F0IrWQKb7FnIyWe"],
+    [388,"AZYFJJgVuKZHFNJuWBKZZE4JjVlKZjD6JZUTKZxEXJKT0KZwFdJDUPKZ2FmI9WRKaQGMJRXsKboE0JMZ7KcKEZJXW9KcGFcJvaFKctF2IuYZKbTFmJwXcKawEvKKXrKa_EaJkX6KbMEqIwWpKcHFSI7V6KcgD8JnXEKcXCFLJZ1"],
+    [578,"AbXAANhfoKckAAM6gNKcDAANMglKbZAANIfdKbXAALKbRKa9AAKHZ8KcAAYJoavKcgAmJqaTKcpCDJdY-KcgFsJWXHKceKNIYUlKb2K2I5UzKbaKOJAUzKbbKGIvUvKbsKIIeUtKbxJiIuVKKbqJWIhVmKbJK3IzVgKavKqIgVCKaYJ7IlVEKZoG5JGWwKZCCkJqZBKX7AALGZYKdZOiJpW8KdWL5J4XLKdTMXJ2W2KdRMcJrW2KdrKlJtXOKePKbJ1XrKemLpJ3XfKekJoJ0YBKeHJdKPXqKeDKAKMYBKeZJOKQX9KecHYKwZFKZ1A3KhaAKaWEHJnXkKbhGoI9VrKdCKqITUTKdvLuH8TIKeEMUHwS5KeVM9HpSbKdyJQIsWUKdqIIJTX7KdvHyJtY9KeVHfKMZ1Ke_EBKVau"],
+    [1048,"AclEIJ9ZaKcPEEJ4aUKcAEcJxYKKb8EeJyY1KcCEgJzZBKb2ELKSZVKb4EYKQZpKbzEfKMZ7KbxEcKLZ_"],
+    [1138,"AatDvJ1YrKalEKJ4YaKavEVJ0YVKbGEtJxYtKbGESJ5ZAKa3ELJ0Y5KaoDTJ0ZIKZLB1Kza6KZHB7K1atKZBB1K2avKY_BuK4axKZBBlK3a7KZABiK1a_KZFBdK1bFKZMBcK1bKKZPBYK1bMKZIBRK0bP"],
+    [1398,"AdLRdHkSNKc1RyHoSXKcyR6HxSUKc1RnHqSvKciRfHpTZKcjPqHrT8KczOPHvToKc5LnH2U4Kc8L3H9VYKczMJH6UOKcmOGIFTvKcbPnIHUKKcSNAIPVMKccO4IZVNKc1LXIaVNKdGKFIjVJKdpLLIhWQKeJJHIjWGKeYJmIYV1Kd-JUIcVoKdiJfIKVkKdKK_H_VbKc5OWIKT0Kc2PmINTqKc0MiIPT5KchMLIYURKcdMKIZU3KcrNtIWVKKdeOZH8UsKfyLLIzSTKgUN8KORZKgDMeJrRaKfHL5JgTHKeIOuJBR6KcBNdI8SpKaPOXH_TTKZyKXIVURKZoJtJBVnKabLOKCaIKbMLUKvcgKcBIPKodTKcjJgJ-akKcsP6JhWsKbnOkJcTXKalLaJHSyKZ1LOI9UcKYpM3IrUcKZCPdHsT0KZRTfHaQtKbIX6HQOMKb2aRG-OVKciarG9NbKcubtG_OJKbUX0HKP2KawPXHjRAKZDKPIMTYKYAGaJWVyKX4CiKOWnKZPAAKjXNKahAALbYAKcJAALLYhKczAALXZGKbgCKKtYdKacDjKSY3KZ_E7J-X_KaCGSJtXjKaaGmJxYOKahGHKOY7KaSFQK6aP"],
+    [2088,"AZvFEM5gCKZTGsMhfIKZBHvMVeVKZHIbMAdrKZIIQL6eFKZJIhL2d9KY_HaMPgLKZKHnMPfqKZWG2MJeIKZuGdMgfHKaTHRMtg5"],
+    [2688,"AexAAF8PWKgxD9FiPiKhYFbFiOjKg-GjFrN9KgOGsFtNvKf-G7F8N3KglGCFuNt"],
+    [3358,"AgAFLFnOkKgkHxFbNfKg4KWFKM5KhHKVFHMlKhyJRE0ND"],
+    [3428,"AafFCGkK-KcaHgF1LIKdSIvGCLuKeHHuGDMTKeQGEF2NDKeGE7GCNdKeRElF9NgKePEpGANvKeSElGBNxKeMEDGCN4KdtD5GEN4KdzDpGAN9Kd8DeGGN7Kd0EDGGN5KeCDeGEN1KeCDjGHN3Kd-DUGGN0"],
+    [4108,"Ad6DGMqdoKdhFzNNexKdGHGNufBKdOHXNugTKdGIvNteqKdFJVN1d_KdGJuOOdpKdiJzN8d6KdoJzN0dxKd2JaNgdrKc_DlJ8XoKdtF5JrW8Kd9G7JVVfKdlKTJJU3KdMJyJAUzKdIK2I5VmKdFH_ImWbKcYHvIzWEKa5JAI_WeKZhKOJAV_KZeKaJTWqKbTFvJbXvKdaG9JeXvKevGWI9WuKeuI4JUWVKdvGWJrWnKdUHgJ-W0Kc0GNKZYsKcrFgK_aJKd-KeMNceKdVKgL8buKdKLeLsa2KdlLtMBaoKeFLHMIbKKecK5MKblKejKnMVb_KfGKlMdcAKfeKxMcbkKf2KGMZcVKgfGoMleVKgdFhM2feKffGeMpfF"],
+    [5098,"AduAAO3jrKc-AAQkl1KcbAARsn4KcVAASBoLKcTAASOooKcVAASaogKcdAAR-oSKcSAASAoZKcGAASGpKKb-AASLpfKb_AASUosKcEAASQoxKb5AASYp5Kb1AASSpBKbuAASVpHKboAASrreKbkAASqqCKbuAASnprKb0AASxqhKb7AASepkKb3AAR3nuKc4HXJFXqKc9JNI5WcKczJsJAWTKcnJqJDWnKcfJjJEWqKceJGJNW4"],
+    [5368,"AfPAnKmbqKfLAtKsbrKfGA0KkbuKfAAxKmbzKe_A1Klb1KfAA-Kvb0KfBBIKvbsKfDCQKWaIKfDEmJlYTKfuJPIjWgKfxMdIBVEKfZOaIHT-KfQO-IHUX"],
+    [5498,"AbxAAQ2i7KbnAARdiqKbgAARthSKbfAARvhMKbmAARkhCKbzAAQxf-KcMAAPLe-KcHAAOegBKb2AAOzhpKbtAAPzi0KbeAAQnjjKbNAARJkiKbEAARYksKbAAARWkqKbPAAQ3j5KfaCMLtZsKfNAAM5chKfCAAOcdRKeZAAP1dKKd4AAQufbKd5AAQ3fJKeGAAQ6fRKeKAAQ0enKejAAPidOKfFAAN4bRKadAAQHfVKZlAAQpfmKaIAAQefcKZuAAQffWKZ2AAP-fKKZpAAPMe6KYnAAOCc1KWxBYNQcsKUwDLM1cyKUSD5M9ckKUSDwMwcRKUcDxMyb2KU_CEMocWKV5AAMocaKX7AAM0cOKbwAAPWgQKb7AAQJg7KcCAAQ2h4KcPAARGjNKcXAARfjPKcsAARcjnKc-AARclJKdIAARil-KdCAARxmQKcwAARqmYKcBAARbl8KaqAARnkvKbXAARtkbKcbAARkjbKcnAASckQKdpAARanmKdBAARQjYKdMAARvonKcBAARsmxKcaAASkpWKcdAAR-oXKcRAAQ5mHKc2AAScmHKcSAAUGmjKcKAAVRpqKcsAAVBpeKdFAAVBnlKdMAAVAnyKdVAzM0fDKdHFOK8aWKc_FYKkZcKdmFKJYVyKdmFKJgW5KdrE_JjU8KdsE2JjXCKdtE7JpWaKdmFUJwWCKddF4JQVXKdPFgJERTKc9FbJRP9KdBFKJOQjKdUFWJEQYKdXFaI-SDKdYFbI9ReKdVFhJAP9KdWFgJBRnKdUFcJERHKdXFqJDQJKdYFdI8S3KdaFWJBQhKddFOJDQ6KdXFIJJVeKdSE_JlV6KdKDiKsZ9KdlDQKlYaKdvDfKmYEKdnDRKtZbKdpDyKoZ1KdsD5KsY4KdoFNKfY8KdhGEKfZwKdGFCKka6KdPE_KlamKddFbKkZsKdZE0KvanKdfEsKzbGKaUA7LqbgKaaBJLabVKaKCELBaeKaEDFKiYfKaAEMKPXQKZ6E2J3WtKZvFVJxWnKZxFlJtWrKZxF1JsXNKZ2FzJvXfKZ6FiJ6XIKadE_J0XaKa4EiJ5XOKb9FLKUXrKdeFXKsYtKesFELbYbKfiEAMUZ9KgZB1NYbyKhKAhOMc0KhXASPJf1KhOAAPvhjKhGAAP6h6KhLAAOxgiKdaKEJfVJKdTKBJlWRKdiKQJuWgKdMHjJ4YxKc2FfKVZzKduFLKWZPKe8GWKeXtKgAG7KiYFKffGyKkXiKe8GiKaXyKenF_KTY5Kd1E6KUY_KcmDbK2aFKcJCDLUa7KcFAuLmb3Kb0AiLsb1KbDANL8crKZVHnJ1XjKZ6HmJuXPKaTHdJ1XFKaLGiKCXTKaIFCKIXsKZ8D5KnYHKaJDMLTaAKaaCZLobKKaxCnLobVKbFD7LYarKbPBRLscNKbRBELvcjKbUA3LydeKbeAWLlczKb4AALIbxKc5AAKXZdKdlAYJuXcKdtBHJlXbKdaBYJxYIKdeBEJpYzKdQA9JuY6Kc0BlKNZOKbvCLK1Z9KbMCVLEbFKbQCRLJbfKbiCQLKbnKbtCLLOblKb1CALUbUKcACPLWaaKcOChLPZjKcbCdLJZiKcfCqLHZYKchCVLFaVKchCYLFa-KceCRK-aYKcZBtLDamKcYBiLDalKcXBbLEbHKcZBlLDbFKcXB3LHZdKbkELLfatKbpECLhblKbvDVLecUKb1CdLmdAKb7ChLkdBKb8CZLgdLKb_CaLgdJKcBCNLlc5Kb_BRMAeMKcHA9Mff2KccA8MqilKdBBaMph0KdkCDMWhYKdjDHMIfmKddDLL5eLKdEDoLud3KcQGJLhcHKcNGNLvb_KcXF6LvbaKcyFaLud_Kc-E8MCdEKdKD0MPd0KdUDJMafXKdICIMxhZKdFBkMyfnKdFBKMlfsKc6BNMdgiKczBrMOfhKc0BqMJgnKcrCJMRgCKcyDCMEfVKc4DtMIeRKc0EPMHdYKc1EfMDeeKc0EPMHe5KcvDyMDeKKcmDRL5d3KcqC-L0e3KcpC_L1e0KcoCzMCdHKcuCwMRc7KdJCOMHfAKdRAjMLfXKdGAHMmedKc_AANFelKcyAANzgJKcfAAO_j-KbxAAQSmbKbBAARznyKasAASon-KabAASrnNKacAASio_KaPAASpoBKaGAASmnyKaKAASNoMKbjEXKjY2KdKHFJMU3KduGpJtXfKc7EJMIdSKceDXOcg-KcQD-OshcKciAZMTdCKccFqJzWHKciGiJlVMKcdGsJqWvKceGJJsW9KcPFNJ_XrKb5ERKPXlKbdDkKlXbKbXDhKrXjKbPDzKsYLKbcEGKkX5KbqEZKaXPKcAEtKPYMKcKE7KRYJKcQFIKQX5KcQFDKOX8KcDFBKZZMKb5EoKnYsKbgDLK_aQKZZIHJ1XEKZfILJ0XAKZtIPJtW5KZ6ICJtXAKaIH4JqXTKaPH9JtXBKaTH5JzWmKahH3JzWdKaZH6J1WMKaGHgJ0WxKZ8HfJwXOKaDG9J8XQKarFrKGX-KbTERKbY_KbVByLwcOKbHAAMaeVKa8AAM5exKasAANug1Ka5AAOLjTKbQAAOdkEKbpAAOqlSKcNAAOgkwKczAdN7lDKdFBFNikIKdGBLNNjHKdDBBNAjpKcWBSNKiqKb5B2NQiuKcGBqNZi7KckBlNZg6Kc8CNNWg3Kc-CANeicKc9CWNohVKc8CeNshuKc8CoNlgsKcuB-NrioKc6BcNei7Kc9BeNfjPKdBA_NniPKc9DPNkhLKcwCpNniZKckBQNoj5Kc2CcNfhLKdEBjNhhNKdHATNjigKdBAANXjkKc8AANPkLKc5AANHkKKdYAAM0j0KdrAAM7i0Kd1AAM8iiKcmAANQihKbtAAMxgoKb4BUMEd8KbyDOLjalKcaEnKpaHKckFEKaZ_KdIFeKJajKdIF-J-YmKdAF1J_XlKdkFqJ8XZKd8EiKRX8KegDGLGZpKfhAhLtaFKgaAAMgaeKgsAANZckKgiAANmdWKgAAANPe8KfGAAMtelKeSDRLoaeKdfFoKfYPKc0HaJ2XuKceILJgXqKcfIjJlV5KcXInJrViKcaIKJlXgKcbHmJxWwKcgHiJyXJKciHbJ1X3KctGlKAXJKc0E7KfZVKcyDULKbhKceArMMdDKcZAAM6fQKcIAAOAhtKcUAAOZf8KcRAAPBhxKaxAjORjlKa8A4OMjJKa9A9OZjOKa_BROijhKbBBROijhKbBBSOajJKbCBSOTi5KbDBTOaj1KbABCOcjhKbABCOUkgKbAAyOgiQKa6BOOfk7KazBmOmiXKazBpOfjmKazBvOfkRKasBqOki3KapBbOeksKaqBIOliKKauEsOefzKauFNOrfiKa_D6OegsKbMAAN0g9KbcAAMTfGKbtAALmcFKcRA8KlY1KcxDGKLWfKdTFIJ9XKKZhCXLRbtKZgAAMaeIKZkAANqd6KY2AAPNeRKYFAAQqhLKX2AARCi-KXpAARIiKKXwAAQ-ioKX3AAQ7h9KYEAAQ1jSKYiAAPyhhKZbAAOBgAKaKAbMdeaKa3CYLjcLKbRDOLKb3KbrERLGacKbzEXLLaNKbvEhLSaSKbjEQLZalKbfETLbajKbaEYLaaZKbBD7LgbHKa2D4LkboKbDDvLacjKbFDiLbczKbaDfLVdBKbdDhLScqKbQDnLNccKbFDuLXbwKa8C7LNbyKaxBFLWb-KanAALvchKayAAL8d7Ka3AAMMeDKa_AAMPd3KbGAAMXeqKbdAAMifzKbeAAMtgXKbxAAM7hpKccAAMjhGKczAAMPfvKc1AAMJfCKcpAAMLeqKcQAAMKesKb-CBLidMKbUDsLFb0KbiExKoaXKcDGZKUZgKccHJKFYMKcqHIJ6WmKcsHAJ0XdKckG2JuYfKcbGvJ7XRKcnGuJ5WlKcwGrKAYuKc2HbKEZEKdDHgKBY9KdUHOKEXcKdeHgKBXtKdhHyKGZIKdjHzKEY9KdhHjKJXuKdUHqKJX2KdLHTKNZCKc9G6KXYAKc9G3KUYTKdCHVKVZAKdHG7KZYJKdFGxKaX-KdcHMKDY9KdoGkKeZPKdwFHKoYfKdQE5K2ZEKdJFSK0Y8KdEFIKuY8Kc7FRK5ZMKc6FVKxZbKdOE8KXYvKdHE-KbZQKdNFBKSZMKdRFDKNYMKdjFbKEYQKdVE3KEYhKdOEgKFX3Kd1D8JuV3KdvE4JlTvKetEoJYUGKeAEjJVUWKeKDMJhUZKdIDQJlSEKdSFdJKSUKdsKzIgTZKeRP_IFTIKePRbH5TJKerQ9H9SjKe7OYIkUEKfcK8JZW3KgHJOKbXeKgBIIK7ZEKgEG2Lbb5KfCDfMbc0Ke8AANZffKe9AAONfVKgIAAN2e4Kf4AAM7frKeBAdMIeWKeXKVKTYDKekK3KGX8KeuK4KUX3Ke1K7KYXUKeqITLZZ5KeeIxLja2KfQH6LFaIKeSHSLJaFKePAAPri1Kd9AAZitUKdTAAaIv8KesBxM0ekKeJC5MRdlKeGB0MTeVKeHBeMSesKeQCNMWfAKecBtMvhUKeZByMshTKeWBmMthWKeGBVMshiKeFBBMnfrKd6DbMVdQKdXFwMOdGKdWHZL-coKdWHUL8ckKdWHML_cyKdhFgMBcrKdmFfL7cTKdVEoMWdYKdGDoMyei"],
+    [10658,"AZ6CLPplpKZVBDP9onKZGAQQVnuKZJAAQfnjKZEAWQenOKY_ABQYnvKY_AAP-m0KZUAAPYlfKZaAAO6ldKZZAsOulzKZZA7OrlwKcYAQN3iTKcdA5NvhJKcrAVNvhrKcmBGNshZKcMBDOrjOKbsB5O9knKaMDOPXk6KZbDBPbmLKZbC8PgmcKZlCpPnlIKZyCCPklGKZ2BwPpkwKZ1BSPtlAKZ2BNPwlMKZ7BBPvlbKZ8BJPqlFKZ9AkPnkwKZ8AfPXkVKZ7B8PUkIKZ3BcPOkPKaCBgPHjwKZ5AhO8jJKZcAtOmioKZnAlOji5KaHBAOhiOKawAAOXiVKa3AAOdiqKa_AAOdiKKbRAAOjibKbWAAOeieKbQAAOiikKbJAAOnimKbGAAOpkEKbDAAOtkZKbGAAOtizKbGAAOui6Ka-AAOsi2Ka-AAOui1Ka7AAO3iyKbBAAO_jOKbUAAO8iUKb2AAO9i4KcgAAPXjJKdkAAP6kc"]]
+  }}
+ }
+}
