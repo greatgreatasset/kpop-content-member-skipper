@@ -1,0 +1,144 @@
+{
+ "format": 6,
+ "videoId": "I6rosrZMnhQ",
+ "title": "KiiiKiii 2026 SEASON’S GREETINGS [KiiiKiii POP INTO COMIC] Teaser",
+ "duration": 37,
+ "scannedAt": "2026-11-30T03:49:37+00:00",
+ "scannerVersion": "0.7.0",
+ "groups": [
+  {
+   "id": "kiiikiii",
+   "name": "KiiiKiii",
+   "faces": 142
+  }
+ ],
+ "skipMembers": [],
+ "skips": [],
+ "highlights": [
+  {
+   "member": "kya",
+   "name": "Kya",
+   "group": "KiiiKiii",
+   "profile": "kiiikiii",
+   "ranges": [
+    {
+     "start": 17.33,
+     "end": 20.67
+    },
+    {
+     "start": 27.67,
+     "end": 34.33
+    }
+   ]
+  }
+ ],
+ "timeline": {
+  "fps": 3.0,
+  "frames": 111,
+  "members": [
+   {
+    "key": "kiiikiii:jiyu",
+    "member": "jiyu",
+    "name": "Jiyu",
+    "group": "KiiiKiii",
+    "profile": "kiiikiii",
+    "default": "normal"
+   },
+   {
+    "key": "kiiikiii:leesol",
+    "member": "leesol",
+    "name": "Leesol",
+    "group": "KiiiKiii",
+    "profile": "kiiikiii",
+    "default": "normal"
+   },
+   {
+    "key": "kiiikiii:sui",
+    "member": "sui",
+    "name": "Sui",
+    "group": "KiiiKiii",
+    "profile": "kiiikiii",
+    "default": "normal"
+   },
+   {
+    "key": "kiiikiii:haum",
+    "member": "haum",
+    "name": "Haum",
+    "group": "KiiiKiii",
+    "profile": "kiiikiii",
+    "default": "normal"
+   },
+   {
+    "key": "kiiikiii:kya",
+    "member": "kya",
+    "name": "Kya",
+    "group": "KiiiKiii",
+    "profile": "kiiikiii",
+    "default": "highlight"
+   }
+  ],
+  "rules": {
+   "fillGap": 3.0,
+   "median": 5,
+   "mergeGap": 1.0,
+   "minSkip": 2.0,
+   "edgeTrim": 0.5,
+   "minTrimmed": 1.5,
+   "hlMedian": 3,
+   "hlMergeGap": 2.0,
+   "hlMin": 1.0
+  },
+  "focusRule": {
+   "minRatio": 1.5,
+   "maxOffCenter": 0.3
+  },
+  "segments": [
+   {"start":0.0,"end":7.0,"state":"none"},
+   {"start":7.0,"end":10.33,"members":["kiiikiii:leesol"],"focus":"kiiikiii:leesol"},
+   {"start":10.33,"end":13.67,"members":["kiiikiii:jiyu"],"focus":"kiiikiii:jiyu"},
+   {"start":13.67,"end":17.33,"members":["kiiikiii:haum"],"focus":"kiiikiii:haum"},
+   {"start":17.33,"end":20.67,"members":["kiiikiii:kya"],"focus":"kiiikiii:kya"},
+   {"start":20.67,"end":24.0,"members":["kiiikiii:sui"],"focus":"kiiikiii:sui"},
+   {"start":24.0,"end":26.0,"members":["kiiikiii:sui"]},
+   {"start":26.0,"end":27.67,"members":["kiiikiii:haum","kiiikiii:jiyu","kiiikiii:leesol"]},
+   {"start":27.67,"end":29.33,"members":["kiiikiii:jiyu","kiiikiii:kya","kiiikiii:leesol","kiiikiii:sui"]},
+   {"start":29.33,"end":31.0,"members":["kiiikiii:haum","kiiikiii:sui"]},
+   {"start":31.0,"end":34.33,"members":["kiiikiii:haum","kiiikiii:jiyu","kiiikiii:kya","kiiikiii:leesol","kiiikiii:sui"]},
+   {"start":34.33,"end":37.0,"state":"none"}
+  ],
+  "faces": {"fps":60,"hold":0.34,"cuts":[213,315,520,723,1239,1444,1552,1652,1754,1857,1959,2055],"tracks":{
+   "kiiikiii:haum": [
+    [828,"AZwHAI1TvKZqHPI0TuKZnHTIyTwKZEHvI6TbKY8HoI4TdKZEH0I0TSKZOHqIxTfKZbHWIpTvKZ9HGImTuKaCGeIrTwKZ1GQIyTwKe6GYFELFKeyGBFILGKe0GJFELNKeyHGFJLLKeeH8FKLtKebIEFTLyKehIFFAMCLenIQFAMXKedImE9MVKeXImFIMR"],
+    [1559,"AlFRYHmP0KloRsHpPlKmMSQHuPeKmpTCHkPRKnJTEHqPSKnhS3HnPeKn0SsHhPdKn9SlHkPXKoJSmHiPMKoNSPHlPQ"],
+    [1759,"AeGU6IjRZKeXWIIjQ9KfSWbIaRYKfjVvIoSAKgBVpIvR4KgFUGI8SmKgTT2I4SbKgWS7I1ShKgSSHIwSyKgSRMI0Sw"],
+    [1859,"Ac7d7GLOFKdFdcGPOOKdNdJGNOIKdacoGKOQKdhckGKOUKdxcnGKOmKeCc8GDOUKePdAGBOVKeRdSGBOGKeMdnGBOT"],
+    [1959,"AqWLSEAI3KqnLOECI5Kq9LQD8I1KrMLUEBI2KreLFEFJELrrLWEEJLKrxLnEIJHKr7MKEFI3KsNMdEHI4KsWMoEKIz"]],
+   "kiiikiii:jiyu": [
+    [628,"AUKJdKmWqKULJdKmWwKUKJWKrW4KUaJHKqXKKU6IyKhXlKVUJUKeXCKVsJaKSWyKV1JMKVXJKWLI7KSXIKWOIZKdXd"],
+    [728,"AbMNFIfRNKbJN7IYQ9KbTPfIkQjKbrQpIPQLKbfQFIaREKbmPjITR5KbiPPIxRgKb0NiJCSGKcyMtJFR-KezM8JNSC"],
+    [1559,"ASYRzHmPVKS-RvHkPgKToRzHePmKUVSPHjO_KU4R_HYPGKVRSDHJPBKVkRuHDPGKV4RjG9O9KWBRNHIO-KWLRDHKOo"],
+    [1659,"AzFVNGqPAKy8VWGoO4KyqVjGpOqKycVPGrOzKyWVaGiOeKyLVlGkOGKx3VOGsOfKxsVOGqOaKxjVNGnOTKxVVQGlOK"],
+    [1859,"AWme9GAOgKXAe9FuOPKXKetFmOtKXLelFuOmKXOeuF7OeKXVeNGCPFKXteUF3O8KX_eXF5O2KYIemF0OxKYCe4F2Ox"],
+    [1959,"AdVMMDrIWKdjMTDsIUKd5MFDtIjKeEMMDzIgKeXMbDuIRLesMHDsIiKe7MODrIfKfLMMDpIoKfWMQDpIgKffL_DqIy"]],
+   "kiiikiii:kya": [
+    [1039,"AhUPJE4LCKhpPNE7K9Kh9PaE8K-Kh9QSE5K5Kh9QXE5LDKiXQTE4K7KisP_E2LHKjFQJEzK2KjZPyExLDKjrPZE2LQKgbGGMLZKKfyG_MGZXKfZIWMIZsKfVJbMMZcKflKlMGZmKgTLXMEZoKgWMFMFZWKgVM9MFY5KgUMxMLZKKgcMuMIY8"],
+    [1659,"AeVT9GHMtKeQTmGLM2KeMTbGJMmKeFTGGMMiKd9S3GNMcKdrSWGTMrKdlSFGKMwKdbSMGHMiKdLSDGNMnKdER4GIMt"],
+    [1859,"Aj_UZHGPYKkJUjHGPFKkhUNG-OkKknUGG_OhKkyUCG6OhKk-UMG8ObKlVUPGyObKlaURG9OaKliUjG3OWKlcVVG5OD"],
+    [1959,"ATKckEuJ0KTWc7EsJhKTic4ExJtKTzc2EuJ4KUJdVEvJsLUddZErJxKUudvEuJWKUzd0EwI5KUzdzEwI9KUtdoEzJC"]],
+   "kiiikiii:leesol": [
+    [418,"AiTE8GWPnKiQGhGXPaKiOHZGRPJKiEH6GYPUKh8IQGSPJKiKH6GUPWKiEH7GZPVKh0KJGcOrKhlL_GXOxKhYLaGTOpKhJLnGYOg"],
+    [528,"AceNhHGTLKb3NgHFTHKbuNhGzTTKbiN9G_SwKbhN_GuSUKbyOiG-R_KbcPLHBSQKbpPfG6SLKbtQfHSSBKbQPKHYSh"],
+    [1559,"AcyOfG-QNKdbO_G2QGKd6O8G1QQKefPiGzP3KfCPvGmPsKfdPoGnP0KftPcGnPyKf6PUGiPsKgEO9GlPyKgKPAGnPc"],
+    [1659,"AMmRqFpOsKMkReFoOjKMTRNFxOmKMTRIFvOUKMJRAF4ODKMAQkF8OSKL4QWF2OPKLzQMFtONKLvQKFoOEKLgQOFvN4"],
+    [1859,"AOzRBFlMEKPHQ-FZLsKPkRAFaL3KPoQ5FdMYKPsQkFhMmKQDQ5FUL0KQMQ7FSL7KQYQ-FNMRKQbRHFOMHKQURTFQMB"],
+    [1959,"AjSK_DmIYKjlLEDdIYKj0K6DkIiKkGLADoIbKkVLADgIeLkgK-DkIiKktLHDlIXKk3LDDpIOKlDKyDpIfKlSK6DsIX"]],
+   "kiiikiii:sui": [
+    [1239,"AXFJTJ1X9KXLKJJ3XxKXHKzJ3X3KW4LuJzYAKWuMIJvYCKWoMVJzYBKWjMhJqYDKWQM_JsXxKWVOCJrXSKWcOiJqXDKWLOWJqXGKdILOMUeKKcmN1MWdRKclNkMqdSKc2NILqdzKdzOYLpegKeDQMLkd3KdfPSL1ebKdBPdL7eHKc8OxLfeZKcUPLL5eh"],
+    [1449,"ARnSeF5NpKSASnF4M9KSjSuGLNIKSyShGNM8KTISdGMNDKTXSgGFNCKTRR-GMNEKTSQxGJNJKTiPxGHNZKUNPZGGNWKUtPSGMNe"],
+    [1659,"AhwD4FrLMKhyD1FpK6KhzDsFpK6KhvDqFnKlKhoDtFvKTKhpDwFrJ8KhlDzFuJsKhiDnFmJ0KhPDjFrJyKgvDgFjJh"],
+    [1759,"AS-TaINS3KTATMISS6KTSStIGTUKT9SRH8TaKUbR6HxThKUVRiH3TmKUURIHyTkKUHQ0HuTQKUCQVHqTXKT6PeHrTc"],
+    [1859,"AQcfKGqP2KQ4ffGmPQKRFfnGkPTKRTf8GjOoKRNf7GnOfKRif-GjOYKR3gCGgOVKSCgCGeOUKSHgOGfOAKSDgUGgOq"],
+    [1959,"AYWnSEpLYKYinnEuLJKY5n_EvKwKZUnwEqK4KZmnrEuLGLZvoPEsK8KZ3ooEtKxKZ6o2EtKsKaApNErKYKaIpAEsKa"]]
+  }}
+ }
+}
