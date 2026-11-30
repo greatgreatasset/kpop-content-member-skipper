@@ -1,0 +1,137 @@
+{
+ "format": 6,
+ "videoId": "biPoJRv3f_U",
+ "title": "BABYMONSTER - ‘FOREVER’ M/V TEASER",
+ "duration": 17,
+ "scannedAt": "2026-11-30T21:54:17+00:00",
+ "scannerVersion": "0.7.0",
+ "groups": [
+  {
+   "id": "babymonster",
+   "name": "BABYMONSTER",
+   "faces": 8
+  }
+ ],
+ "skipMembers": [
+  {
+   "member": "pharita",
+   "name": "Pharita",
+   "group": "BABYMONSTER",
+   "profile": "babymonster"
+  }
+ ],
+ "skips": [],
+ "highlights": [
+  {
+   "member": "chiquita",
+   "name": "Chiquita",
+   "group": "BABYMONSTER",
+   "profile": "babymonster",
+   "ranges": [
+    {
+     "start": 2.0,
+     "end": 3.0
+    }
+   ]
+  }
+ ],
+ "timeline": {
+  "fps": 3.0,
+  "frames": 52,
+  "members": [
+   {
+    "key": "babymonster:ruka",
+    "member": "ruka",
+    "name": "Ruka",
+    "group": "BABYMONSTER",
+    "profile": "babymonster",
+    "default": "normal"
+   },
+   {
+    "key": "babymonster:pharita",
+    "member": "pharita",
+    "name": "Pharita",
+    "group": "BABYMONSTER",
+    "profile": "babymonster",
+    "default": "skip"
+   },
+   {
+    "key": "babymonster:asa",
+    "member": "asa",
+    "name": "Asa",
+    "group": "BABYMONSTER",
+    "profile": "babymonster",
+    "default": "normal"
+   },
+   {
+    "key": "babymonster:ahyeon",
+    "member": "ahyeon",
+    "name": "Ahyeon",
+    "group": "BABYMONSTER",
+    "profile": "babymonster",
+    "default": "normal"
+   },
+   {
+    "key": "babymonster:rami",
+    "member": "rami",
+    "name": "Rami",
+    "group": "BABYMONSTER",
+    "profile": "babymonster",
+    "default": "normal"
+   },
+   {
+    "key": "babymonster:rora",
+    "member": "rora",
+    "name": "Rora",
+    "group": "BABYMONSTER",
+    "profile": "babymonster",
+    "default": "normal"
+   },
+   {
+    "key": "babymonster:chiquita",
+    "member": "chiquita",
+    "name": "Chiquita",
+    "group": "BABYMONSTER",
+    "profile": "babymonster",
+    "default": "highlight"
+   }
+  ],
+  "rules": {
+   "fillGap": 3.0,
+   "median": 5,
+   "mergeGap": 1.0,
+   "minSkip": 2.0,
+   "edgeTrim": 0.5,
+   "minTrimmed": 1.5,
+   "hlMedian": 3,
+   "hlMergeGap": 2.0,
+   "hlMin": 1.0
+  },
+  "focusRule": {
+   "minRatio": 1.5,
+   "maxOffCenter": 0.3
+  },
+  "segments": [
+   {"start":0.0,"end":2.0,"state":"unknown"},
+   {"start":2.0,"end":3.0,"members":["babymonster:chiquita"],"focus":"babymonster:chiquita"},
+   {"start":3.0,"end":4.0,"state":"wide"},
+   {"start":4.0,"end":5.0,"state":"none"},
+   {"start":5.0,"end":6.67,"members":["babymonster:pharita","babymonster:rami"],"focus":"babymonster:pharita"},
+   {"start":6.67,"end":8.0,"state":"wide"},
+   {"start":8.0,"end":9.33,"members":["babymonster:ruka"],"focus":"babymonster:ruka"},
+   {"start":9.33,"end":17.33,"state":"none"}
+  ],
+  "faces": {"fps":60,"hold":0.34,"cuts":[125,178,290,398,480,556,678],"tracks":{
+   "babymonster:chiquita": [
+    [128,"Ab-QrJfWEKbqSyJ3WyKbGTXKAWZKa0SeKTW5KaySdKaXG"]],
+   "babymonster:pharita": [
+    [298,"AemWGG1PjKeaWtHAO-KeaXwG-OeKeCYjGrNcKd4ZSGgMgKd3Y0GRNOKd1YHGLQTKeAYiFSOJKeAYUE5MwKeEXuEZMB"],
+    [398,"AfvR7BPDFKfrR0BIDDKfiR-BDC5KfWSNBFCxKfRSSBFCwKfPSOBHCxKfRSMBMCxKfVSMBPCuKfWSLBOCw"]],
+   "babymonster:rami": [
+    [298,"AwoWODyG-KwrWKD5HKKwrW6D4GwKwvXbD4GyKwvXwEAGpKwyYZD7GIKwwZQD6GBKwtZ8D0GAKwra1DsFyKwmbGDvGL"],
+    [448,"AoraaBZCxKoeaaBXCzKoaaXBTCqKoVaTBWCm"]],
+   "babymonster:ruka": [
+    [488,"AZ_SsJPTVKa-SnIwSdKbtS_IjRtKcsTaIWQjKdANmJjUZKdlMTJRUxKd2LTJHVL"]]
+  }}
+ }
+}
