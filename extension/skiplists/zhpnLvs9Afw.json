@@ -1,0 +1,163 @@
+{
+ "format": 6,
+ "videoId": "zhpnLvs9Afw",
+ "title": "2025 BABYMONSTER 1st WORLD TOUR [HELLO MONSTERS] IN NORTH AMERICA - MESSAGE VIDEO",
+ "duration": 35,
+ "scannedAt": "2026-11-30T17:30:49+00:00",
+ "scannerVersion": "0.7.0",
+ "groups": [
+  {
+   "id": "babymonster",
+   "name": "BABYMONSTER",
+   "faces": 120
+  }
+ ],
+ "skipMembers": [
+  {
+   "member": "pharita",
+   "name": "Pharita",
+   "group": "BABYMONSTER",
+   "profile": "babymonster"
+  }
+ ],
+ "skips": [
+  {
+   "start": 5.17,
+   "end": 9.17
+  }
+ ],
+ "highlights": [
+  {
+   "member": "chiquita",
+   "name": "Chiquita",
+   "group": "BABYMONSTER",
+   "profile": "babymonster",
+   "ranges": [
+    {
+     "start": 2.33,
+     "end": 4.67
+    },
+    {
+     "start": 20.0,
+     "end": 30.33
+    }
+   ]
+  }
+ ],
+ "timeline": {
+  "fps": 3.0,
+  "frames": 104,
+  "members": [
+   {
+    "key": "babymonster:ruka",
+    "member": "ruka",
+    "name": "Ruka",
+    "group": "BABYMONSTER",
+    "profile": "babymonster",
+    "default": "normal"
+   },
+   {
+    "key": "babymonster:pharita",
+    "member": "pharita",
+    "name": "Pharita",
+    "group": "BABYMONSTER",
+    "profile": "babymonster",
+    "default": "skip"
+   },
+   {
+    "key": "babymonster:asa",
+    "member": "asa",
+    "name": "Asa",
+    "group": "BABYMONSTER",
+    "profile": "babymonster",
+    "default": "normal"
+   },
+   {
+    "key": "babymonster:ahyeon",
+    "member": "ahyeon",
+    "name": "Ahyeon",
+    "group": "BABYMONSTER",
+    "profile": "babymonster",
+    "default": "normal"
+   },
+   {
+    "key": "babymonster:rami",
+    "member": "rami",
+    "name": "Rami",
+    "group": "BABYMONSTER",
+    "profile": "babymonster",
+    "default": "normal"
+   },
+   {
+    "key": "babymonster:rora",
+    "member": "rora",
+    "name": "Rora",
+    "group": "BABYMONSTER",
+    "profile": "babymonster",
+    "default": "normal"
+   },
+   {
+    "key": "babymonster:chiquita",
+    "member": "chiquita",
+    "name": "Chiquita",
+    "group": "BABYMONSTER",
+    "profile": "babymonster",
+    "default": "highlight"
+   }
+  ],
+  "rules": {
+   "fillGap": 3.0,
+   "median": 5,
+   "mergeGap": 1.0,
+   "minSkip": 2.0,
+   "edgeTrim": 0.5,
+   "minTrimmed": 1.5,
+   "hlMedian": 3,
+   "hlMergeGap": 2.0,
+   "hlMin": 1.0
+  },
+  "focusRule": {
+   "minRatio": 1.5,
+   "maxOffCenter": 0.3
+  },
+  "segments": [
+   {"start":0.0,"end":2.33,"members":["babymonster:ahyeon"],"focus":"babymonster:ahyeon"},
+   {"start":2.33,"end":4.67,"members":["babymonster:ahyeon","babymonster:asa","babymonster:chiquita","babymonster:pharita","babymonster:rora","babymonster:ruka"]},
+   {"start":4.67,"end":9.67,"members":["babymonster:pharita"],"focus":"babymonster:pharita"},
+   {"start":9.67,"end":14.0,"members":["babymonster:ahyeon"],"focus":"babymonster:ahyeon"},
+   {"start":14.0,"end":16.0,"members":["babymonster:ruka"],"focus":"babymonster:ruka"},
+   {"start":16.0,"end":18.33,"members":["babymonster:asa"],"focus":"babymonster:asa"},
+   {"start":18.33,"end":20.0,"members":["babymonster:rora"],"focus":"babymonster:rora"},
+   {"start":20.0,"end":26.67,"members":["babymonster:chiquita"],"focus":"babymonster:chiquita"},
+   {"start":26.67,"end":30.33,"members":["babymonster:ahyeon","babymonster:asa","babymonster:chiquita","babymonster:pharita","babymonster:rora","babymonster:ruka"]},
+   {"start":30.33,"end":34.67,"state":"none"}
+  ],
+  "faces": {"fps":60,"hold":0.34,"cuts":[135,275,588,831,956,1599],"tracks":{
+   "babymonster:ahyeon": [
+    [0,"AbxLILBamIb4LRK2bVKbtL9K4bmKbLMaK3bZKayNzKzbMKavN3KybVKayNcK0bWKawNQK1bVKasNJK5a0KajLVLGbYKa9LGLAcTKbFK9K9ciKbIKzK6bhKatJ8K_bc"],
+    [138,"ARjW4DiH_KRoXFDfIJKRaXODqIAKRaW7DpH_KRiWvDoICKRXW4DtIFKRiWxDmINKRuW6DhIIKRqW2DgINKRxW8DfIHKSAXKDmIDKSAXQDkH_KR-XgDlH1KR_XZDlIR"],
+    [588,"AYXK7LZaNKZAKnLHa0KaHLCKwamKa-LcKuasKbILMKwbAKa0LUKoaqKamMBKpbMKbAMMKrbSKbtMTKza_Kb7MHK4aYKcKMpKua7KclQiKoa8Kb-QSKrbCKbRPhKya9KbWOtKrbLKbdN6K2bOKb3MYK_bRKcGMCKtbeKb-NXKnarKcPMnKfbGKbqMaKkbPKbQMmKnbXKbLMEKrbjKbOLpKwbYKbRLIK0a9"],
+    [1599,"ASGWyDdICKRxXYDdH6KRkXVDaH5KRkXSDcH0KRuXMDcH9KRuXPDeH9KRmXIDdICKRdXCDbIfKReW9DaIjKRgXEDgILKRqW1DdH5KRpWpDgICKRDXbD8HxKRLXaD8IEKRbXTDxIJKReXQDwIKKRkXFDrIHKRlXMDqHzKR5W_DcHsKSHW5DqHsKSCW1DgHgKR9W1DgHnKR3W5DgHi"]],
+   "babymonster:asa": [
+    [138,"AY2NRCaF-KY4N5CdGHKY6ODCbGBKY6OGCdGDKY9OFCfGCKY9OFCfGCKY_OECeGEKZAOBCdGAKY_N5CfGEKZBN2CeGBKZDN5CdF6KZFN8CbFyKZFN_CaFtKZJOACaFu"],
+    [958,"AZHMdLqezKZ0NbLYdWKZ3OhLddBKY6ORLedZKYiNvLfeJLYeNJLfejKY_MvLTeZKYvLDLhd9KYrJdLYdzKZMLsLhdwKZBMPLqd9KYwO1LxdqKZhQbLgcqKZgNyLXdVKZJMQLnd3"],
+    [1599,"AYzNMCcF-KYzN2CgGMKYzNzCgGHKY1N6CeGFKY1OBChGJKY4N5CiGJKY7N7CiGPKY9N7CfGSKY-N4CfGLKY-N6CdF5KZANyCaF4KZBNkCcGCKZBNqCdF8KZCNrCbGbKZANtCbGcKY8NwCcGYKY-N0CbGVKY8N2CbGIKY6NyCcGHKY8NzCcF_KZBN9CgFuKZQOTCgFnKZVOQCgFp"]],
+   "babymonster:chiquita": [
+    [138,"AjwN2CeF_KjqN5CcF9KjqN4CfF8KjtN5CYGAKj1N6CfFpKj8N_CeFxKkAN6CfF-Kj6N7CeF9KjwN4CfF_KjpN3ChFuKjgNzCeFjKjaN2CfFoKjSOACcFhKjKN_CeFl"],
+    [1199,"AZMK2MbeHKZwLsMfdXKZiMxMPelKZ4N6MMecKZ6OeMPe1KZkObMResKZZOdMOeGKZfOZMIeqKZPObMRe-KZTMEMAecKZsMRMPdZKZ4OiMQekKY1OLMFeFKZJOZMEd-KYwOQMHd_KZWPZL3etKZcPYMCeCKZHPOL1dEKYpMgMefJKYwMkMeefKYrL3Med9KYbL8ModcKXZL9MzdjKXdL1MtdNKX2NEMgfFKZZP2MnebKY6QnMDd1KY-P3MJd4KYeNhMYeIKZKMjMTeKKZMMFMZecKZDLUMcd-KZTMhMYd8KYcOXMjd5KXqMMMGeSKYaMEMneyKX-OUMkeMKYFOVMde-KX_OiMkeUKXfOYNKem"],
+    [1599,"AkGN5ChF9KkJOgCfF7KkLO3CeFuKkJObCgF0KkJOcCeF3KkKOXCgGEKkHOXCfF3KkEOcCiGJKkEOWChGWKkDOWCgGMKkCOLCjGJKkBOHCjGCKj5OKChGOKj4OOCiGZKj1ONChGZKj5OOCiGYKj7ONChGUKj_OPCfGTKkAOPCgF5KkAOOCgFyKkAOSCgFuKkBOSCfFuKkCOTChFu"]],
+   "babymonster:pharita": [
+    [138,"AMAL2C3GvKL_MLC3GvKL9MPC2GvKL9MOC3GzKL-MQC3GlKL4MOC6GoKLwMKC6GtKLwMJC5GvKLwMIC5GwKLwMJC5GvKLyMIC4GrKL1MJCzGgKL0MHCyGiKL4MFCxGh"],
+    [278,"AbkKOMMfTKbuJ8Mde6KbsLjMfgVKbDL0MLe9Ka8MyMLfQKa8MzMIe0Ka4LlMPfGKatKKMPfCKawKeMPfSKa9K3MXecKayLNMTgMKa-LxMRebKa6NOMQedKbAMeMPeLKbBMZMVeDKauKPMGezKacLNMBfdKaVOBL4eWKaINoMCeWKaINRMBexKaTL6MJe1KaZJ2MJeoKaEJeMmegKaDKMMaefKaPLDMneRKatNrMbecKbHNfMNegKbBM0MAerKa9LqMQelKbtMIL4e-KbuLSL3ed"],
+    [1599,"AL3L6C1GuKL3MAC3G3KL9MKCzGqKL4MKC2GuKL0MJC3GyKL0MLC4G0KL1MPC4GzKL2MQC3HDKL2MQC2HIKL4MPC0G-KL3MOC5GrKL-MNC6GoKMEMMC4GkKMBMTC7G3KMBMUC9G0KL-MQC9G6KL-MVC6G1KL8MXC5GzKL6MWC3GyKL6MWC0GqKLzMTC3GrKLwMSC4GoKLwMSC3Gn"]],
+   "babymonster:rora": [
+    [138,"AvlMXCzGVKvdMcC1GYKvXMWCwGbKvZMVCxGhKvaMeCyGSKvaMgCzGWKvaMgCxGgKvaMeCwGdKvcMbCyGeKvZMcCxGcKvMMfCzGdKvDMnCzGXKvFMkCxGSKvHMuCwGL"],
+    [1109,"AZ0MWLzcyKZ5MpL1dEKaQNKL7djKaePLL3dKKZ_QELmczKaRP1LpdGKZwPsLOcjKZrQOK5cEKZ3QULFb1"],
+    [1599,"AvsMVCxGhKvnMnC2GcKvqMqC1GeKvoMtCsGcKvtM4CuGpKv6M6CuGkKv6M3CsGjKv6M2CsG2Kv5M0CqGwKv4M0CoGfKv7MpCsGUKvzMmCtGlKvzMwCtGdKvxM1CyG_Kv3M3CtG8Kv7M3CtG-Kv3NICsGyKv3NFCsGqKv2M9CuGcKvvM_CuGaKvuNBCsGZKvoNSCtGRKvpNHC0GZ"]],
+   "babymonster:ruka": [
+    [138,"AnJYFDzIKKmPZlEDH4KlZZmEiIFKlZZVETH-KlsZVEJHwKmCY_EGIGKmXYhD_IPKmgYSEGITKm5X9D8IMKncXWD3IJKoYWXDoINKpMWADrH7KpsV7DkH-KpuWJDjH9"],
+    [838,"AbjKrKjZrKamLgKyZIKYtODLVYLKZAM0LCZOKZlLNK9ZmKanK9KSZjKbAMJKQYsKaTL0KeZSKaFLmKZZeKZ-L2KUZEKaFLbKbZhKabKHKYZJ"],
+    [1599,"ApfWuDjIkKplW5DgIgKpmXRDhIMKphXFDgIcKpTXYDhIdKpIXZDlIwKpIXgDeIUKpGXfDhIcKpHXgDiIfKpKXGDeITKo-WQDhIHKo8WIDmIJKo9WUDuIkKo-WhD0JEKo8WgDwI9Ko9WcDwI6KpBWlDvImKpCWnDuIYKpHWoDxISKpQWwDvIOKpVXEDuH9KpOXBD0H5KpWXBDvH4"]]
+  }}
+ }
+}
