@@ -1,0 +1,177 @@
+{
+ "format": 6,
+ "videoId": "QclXARMU8Wc",
+ "title": "2025 BABYMONSTER 1st WORLD TOUR [HELLO MONSTERS] IN SEOUL SPOT VIDEO",
+ "duration": 33,
+ "scannedAt": "2026-11-30T19:58:28+00:00",
+ "scannerVersion": "0.7.0",
+ "groups": [
+  {
+   "id": "babymonster",
+   "name": "BABYMONSTER",
+   "faces": 8
+  }
+ ],
+ "skipMembers": [
+  {
+   "member": "pharita",
+   "name": "Pharita",
+   "group": "BABYMONSTER",
+   "profile": "babymonster"
+  }
+ ],
+ "skips": [],
+ "highlights": [],
+ "timeline": {
+  "fps": 3.0,
+  "frames": 97,
+  "members": [
+   {
+    "key": "babymonster:ruka",
+    "member": "ruka",
+    "name": "Ruka",
+    "group": "BABYMONSTER",
+    "profile": "babymonster",
+    "default": "normal"
+   },
+   {
+    "key": "babymonster:pharita",
+    "member": "pharita",
+    "name": "Pharita",
+    "group": "BABYMONSTER",
+    "profile": "babymonster",
+    "default": "skip"
+   },
+   {
+    "key": "babymonster:asa",
+    "member": "asa",
+    "name": "Asa",
+    "group": "BABYMONSTER",
+    "profile": "babymonster",
+    "default": "normal"
+   },
+   {
+    "key": "babymonster:ahyeon",
+    "member": "ahyeon",
+    "name": "Ahyeon",
+    "group": "BABYMONSTER",
+    "profile": "babymonster",
+    "default": "normal"
+   },
+   {
+    "key": "babymonster:rami",
+    "member": "rami",
+    "name": "Rami",
+    "group": "BABYMONSTER",
+    "profile": "babymonster",
+    "default": "normal"
+   },
+   {
+    "key": "babymonster:rora",
+    "member": "rora",
+    "name": "Rora",
+    "group": "BABYMONSTER",
+    "profile": "babymonster",
+    "default": "normal"
+   },
+   {
+    "key": "babymonster:chiquita",
+    "member": "chiquita",
+    "name": "Chiquita",
+    "group": "BABYMONSTER",
+    "profile": "babymonster",
+    "default": "highlight"
+   }
+  ],
+  "rules": {
+   "fillGap": 3.0,
+   "median": 5,
+   "mergeGap": 1.0,
+   "minSkip": 2.0,
+   "edgeTrim": 0.5,
+   "minTrimmed": 1.5,
+   "hlMedian": 3,
+   "hlMergeGap": 2.0,
+   "hlMin": 1.0
+  },
+  "focusRule": {
+   "minRatio": 1.5,
+   "maxOffCenter": 0.3
+  },
+  "segments": [
+   {"start":0.0,"end":7.33,"state":"none"},
+   {"start":7.33,"end":7.67,"members":["babymonster:ahyeon"]},
+   {"start":7.67,"end":10.0,"state":"none"},
+   {"start":10.0,"end":10.33,"state":"wide"},
+   {"start":10.33,"end":10.67,"state":"none"},
+   {"start":10.67,"end":11.33,"state":"unknown"},
+   {"start":11.33,"end":12.0,"members":["babymonster:asa"],"focus":"babymonster:asa"},
+   {"start":12.0,"end":12.33,"members":["babymonster:chiquita"],"partial":["babymonster:pharita"]},
+   {"start":12.33,"end":12.67,"members":["babymonster:chiquita","babymonster:pharita"]},
+   {"start":12.67,"end":14.0,"state":"none"},
+   {"start":14.0,"end":14.33,"state":"unknown"},
+   {"start":14.33,"end":14.67,"members":["babymonster:ruka"],"partial":["babymonster:chiquita"]},
+   {"start":14.67,"end":15.33,"members":["babymonster:ruka"],"focus":"babymonster:ruka"},
+   {"start":15.33,"end":15.67,"state":"unknown"},
+   {"start":15.67,"end":16.0,"members":["babymonster:ahyeon","babymonster:chiquita","babymonster:pharita","babymonster:ruka"]},
+   {"start":16.0,"end":16.33,"members":["babymonster:rami"]},
+   {"start":16.33,"end":16.67,"members":["babymonster:rora"],"focus":"babymonster:rora"},
+   {"start":16.67,"end":18.0,"state":"none"},
+   {"start":18.0,"end":18.33,"members":["babymonster:ruka"],"focus":"babymonster:ruka"},
+   {"start":18.33,"end":19.0,"members":["babymonster:pharita"],"focus":"babymonster:pharita"},
+   {"start":19.0,"end":19.67,"state":"none"},
+   {"start":19.67,"end":21.0,"state":"unknown"},
+   {"start":21.0,"end":21.33,"state":"none"},
+   {"start":21.33,"end":21.67,"state":"unknown"},
+   {"start":21.67,"end":22.0,"members":["babymonster:chiquita"],"focus":"babymonster:chiquita"},
+   {"start":22.0,"end":22.33,"state":"none"},
+   {"start":22.33,"end":22.67,"partial":["babymonster:chiquita","babymonster:pharita"],"focus":"babymonster:pharita"},
+   {"start":22.67,"end":23.0,"members":["babymonster:rora"]},
+   {"start":23.0,"end":23.33,"state":"unknown"},
+   {"start":23.33,"end":23.67,"members":["babymonster:rami"],"focus":"babymonster:rami"},
+   {"start":23.67,"end":24.0,"members":["babymonster:pharita"],"focus":"babymonster:pharita"},
+   {"start":24.0,"end":24.33,"members":["babymonster:ruka"]},
+   {"start":24.33,"end":25.33,"state":"unknown"},
+   {"start":25.33,"end":25.67,"state":"none"},
+   {"start":25.67,"end":26.0,"state":"unknown"},
+   {"start":26.0,"end":32.33,"state":"none"}
+  ],
+  "faces": {"fps":60,"hold":0.34,"cuts":[120,125,127,221,283,295,298,410,425,444,446,466,492,521,528,590,646,682,718,763,766,773,830,869,922,946,1006,1070,1097,1135,1178,1188,1200,1250,1277,1294,1313,1320,1327,1334,1342,1349,1356,1397,1421],"tracks":{
+   "babymonster:ahyeon": [
+    [449,"AAVK7DqJ9JB8JvDnJq"],
+    [948,"ASOG1D8Lz"],
+    [1238,"AmCKmGMQW"]],
+   "babymonster:asa": [
+    [689,"Ad8UhGCPSJdPTjGWQdKZ3QZF7PX"]],
+   "babymonster:chiquita": [
+    [449,"AtUOYEDJ5JtmNGD7Iz"],
+    [718,"AdXU4FALGMbRXVFaLIJaRWyFdLAKawVcFtKPJboRVF4LW"],
+    [869,"A9jEMCcIW"],
+    [948,"ABJlLDRGw"],
+    [1308,"AbgQ1FgMa"],
+    [1349,"AyOjcNxcj"]],
+   "babymonster:pharita": [
+    [718,"A6kknFbTbM37iuIEUxJ1QhkJYU9K07f5JmVQJ4cdPHjVT"],
+    [948,"AhArTDEHV"],
+    [1099,"AbROZFOMT"],
+    [1109,"AcVY4F7PHJcGRwGqPwKcGLjG7RC"],
+    [1349,"AKxAASZmy"],
+    [1428,"AfxRXEzK7KgBSNGtRT"]],
+   "babymonster:rami": [
+    [958,"AJyWZCcE9"],
+    [970,"AL8TcCRE7"],
+    [1409,"AaGKqE7KuJYNIJE8K0"]],
+   "babymonster:rora": [
+    [458,"APvFAELJT"],
+    [979,"AQ5TYGnQqKSrUBGnQ1JTAU9GeP_"],
+    [1339,"AaDNvIjUv"],
+    [1358,"AeVLsG_SvKdIVDEFJzKcUT_EzMq"]],
+   "babymonster:ruka": [
+    [869,"ArqF4DPITJtaFdDQIcKtzHlDTIgKsjEpDkInMtnDND-Jm"],
+    [948,"AvrP2ElLT"],
+    [1078,"AjuJOJ9ZOMmdKtKNYU"],
+    [1318,"AejQSGDOl"],
+    [1450,"AlCSoFRNqJoZTpFSNBKpSVzFZM2JovS7FcMmKnCKmE6M1KlbG5FTNTMlDGbFPM2"]]
+  }}
+ }
+}
